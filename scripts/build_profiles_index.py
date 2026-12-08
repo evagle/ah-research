@@ -117,7 +117,7 @@ def discover_profiles(profiles_dir: Path) -> list[Profile]:
     )
 
 
-def _profile_rows(profiles: list[Profile]) -> str:
+def latest_profiles(profiles: list[Profile]) -> list[Profile]:
     latest_by_symbol: dict[str, Profile] = {}
     for profile in profiles:
         current = latest_by_symbol.get(profile.symbol)
@@ -126,11 +126,16 @@ def _profile_rows(profiles: list[Profile]) -> str:
             current.variant,
         ):
             latest_by_symbol[profile.symbol] = profile
+    return sorted(
+        latest_by_symbol.values(),
+        key=lambda profile: (profile.as_of, profile.company.casefold(), profile.symbol),
+        reverse=True,
+    )
 
+
+def _profile_rows(profiles: list[Profile]) -> str:
     rows: list[str] = []
     for profile in profiles:
-        is_latest = latest_by_symbol[profile.symbol] == profile
-        latest = '<span class="status">最新</span>' if is_latest else ""
         variant = html.escape(profile.variant or "正式版")
         source = (
             f'<a class="source-link" href="{html.escape(profile.markdown_filename)}">源文件</a>'
@@ -153,7 +158,8 @@ def _profile_rows(profiles: list[Profile]) -> str:
                     f"{profile.as_of.isoformat()}</time></td>",
                     f"  <td>{variant}</td>",
                     f'  <td class="actions"><a class="report-link" '
-                    f'href="{html.escape(profile.filename)}">阅读报告</a>{source}{latest}</td>',
+                    f'href="{html.escape(profile.filename)}">阅读报告</a>{source}'
+                    '<span class="status">最新</span></td>',
                     "</tr>",
                 )
             )
@@ -162,6 +168,7 @@ def _profile_rows(profiles: list[Profile]) -> str:
 
 
 def render_index(profiles: list[Profile]) -> str:
+    profiles = latest_profiles(profiles)
     companies = len({profile.symbol for profile in profiles})
     markets = len({profile.market for profile in profiles})
     latest_date = max((profile.as_of for profile in profiles), default=None)

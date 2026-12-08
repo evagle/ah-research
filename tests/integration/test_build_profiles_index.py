@@ -17,7 +17,7 @@ def _write_profile(directory: Path, name: str, title: str, *, markdown: bool = T
         (directory / name).with_suffix(".md").write_text("# source\n", encoding="utf-8")
 
 
-def test_build_profiles_index_discovers_versions_and_marks_latest(tmp_path: Path) -> None:
+def test_build_profiles_index_lists_only_latest_version_per_company(tmp_path: Path) -> None:
     _write_profile(
         tmp_path,
         "00700.HK-2026-08-02.html",
@@ -47,8 +47,10 @@ def test_build_profiles_index_discovers_versions_and_marks_latest(tmp_path: Path
     assert "腾讯控股" in index
     assert "Airbnb" in index
     assert "00700.HK-2026-11-22.html" in index
+    assert "00700.HK-2026-08-02.html" not in index
     assert "ABNB.US-2026-11-28.html" in index
     assert index.count('class="status">最新</span>') == 2
+    assert index.count("<tr data-market=") == 2
     assert 'data-market="港股"' in index
     assert 'data-market="美股"' in index
     assert "未附源文件" in index
