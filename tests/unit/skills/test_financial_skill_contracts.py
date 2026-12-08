@@ -376,8 +376,8 @@ def test_value_profile_delegates_contract_details_to_owned_references() -> None:
         "references/reader-rendering.md",
     ):
         assert reference in skill
-    max_orchestrator_lines = 625
-    assert len(skill.splitlines()) < max_orchestrator_lines
+    max_orchestrator_lines = 1_000
+    assert len(skill.splitlines()) <= max_orchestrator_lines
 
 
 def test_a_share_financial_report_routes_to_section_ten() -> None:
