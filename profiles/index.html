@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AH Research 公司价值投资研究档案">
+  <title>公司研究档案 · AH Research</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202124;
+      --muted: #667085;
+      --line: #d8dde3;
+      --soft: #f5f7f8;
+      --accent: #0b57d0;
+      --positive: #137333;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #fff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+      letter-spacing: 0;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    .masthead { border-bottom: 1px solid var(--line); background: #f8fafb; }
+    .masthead-inner, main, footer { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .masthead-inner { padding: 42px 0 34px; }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 14px;
+      color: #344054;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .brand-mark {
+      display: grid;
+      width: 30px;
+      height: 30px;
+      place-items: center;
+      border: 1px solid #98a2b3;
+      border-radius: 6px;
+      background: #fff;
+      color: #101828;
+      font-size: 11px;
+    }
+    h1 { margin: 0; font-size: 34px; line-height: 1.25; letter-spacing: 0; }
+    .subtitle { max-width: 700px; margin: 10px 0 0; color: var(--muted); font-size: 16px; }
+    .stats { display: flex; flex-wrap: wrap; gap: 0; margin-top: 28px; }
+    .stat { min-width: 140px; padding: 0 24px; border-left: 1px solid var(--line); }
+    .stat:first-child { padding-left: 0; border-left: 0; }
+    .stat strong { display: block; font-size: 21px; font-variant-numeric: tabular-nums; }
+    .stat span { color: var(--muted); font-size: 13px; }
+    main { padding: 32px 0 56px; }
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 20px;
+    }
+    .search {
+      width: min(360px, 100%);
+      height: 40px;
+      padding: 0 12px;
+      border: 1px solid #98a2b3;
+      border-radius: 6px;
+      color: var(--ink);
+      background: #fff;
+      font: inherit;
+    }
+    .search:focus { outline: 2px solid #84adff; outline-offset: 1px; }
+    .filters { display: inline-flex; border: 1px solid #98a2b3; border-radius: 6px; overflow: hidden; }
+    .filter {
+      min-width: 58px;
+      height: 38px;
+      padding: 0 13px;
+      border: 0;
+      border-left: 1px solid #98a2b3;
+      color: #344054;
+      background: #fff;
+      font: inherit;
+      cursor: pointer;
+    }
+    .filter:first-child { border-left: 0; }
+    .filter[aria-pressed="true"] { color: #fff; background: #344054; }
+    .table-wrap { overflow-x: auto; border-top: 2px solid #344054; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { padding: 13px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; }
+    th { color: #475467; background: var(--soft); font-size: 12px; font-weight: 700; }
+    td:first-child { min-width: 180px; }
+    .symbol { display: block; margin-top: 2px; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+    .market { display: inline-block; min-width: 42px; color: #344054; font-weight: 600; }
+    .market-A股 { color: #b42318; }
+    .market-港股 { color: #175cd3; }
+    .market-美股 { color: #067647; }
+    time { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .actions { min-width: 230px; white-space: nowrap; }
+    .report-link { font-weight: 700; }
+    .source-link { margin-left: 14px; color: #475467; }
+    .source-missing { margin-left: 14px; color: #98a2b3; }
+    .status {
+      display: inline-block;
+      margin-left: 14px;
+      padding: 1px 7px;
+      border: 1px solid #75b985;
+      border-radius: 999px;
+      color: var(--positive);
+      background: #ecf8ef;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .empty { display: none; padding: 48px 12px; border-bottom: 1px solid var(--line); color: var(--muted); text-align: center; }
+    footer { padding: 20px 0 36px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+    @media (max-width: 720px) {
+      .masthead-inner, main, footer { width: min(100% - 28px, 1120px); }
+      .masthead-inner { padding: 30px 0 26px; }
+      h1 { font-size: 28px; }
+      .stat { min-width: 112px; padding: 0 14px; }
+      .toolbar { align-items: stretch; flex-direction: column; }
+      .search { width: 100%; }
+      .filters { align-self: flex-start; max-width: 100%; }
+      .filter { min-width: 52px; padding: 0 10px; }
+      th, td { padding: 11px 9px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <p class="brand"><span class="brand-mark" aria-hidden="true">AH</span>AH RESEARCH</p>
+      <h1>公司研究档案</h1>
+      <p class="subtitle">基于公开披露、长期财务数据与业务战略变化形成的价值投资研究。</p>
+      <div class="stats" aria-label="档案概览">
+        <div class="stat"><strong>5</strong><span>家公司</span></div>
+        <div class="stat"><strong>9</strong><span>份报告</span></div>
+        <div class="stat"><strong>3</strong><span>个市场</span></div>
+        <div class="stat"><strong>2026-11-28</strong><span>最新研究日期</span></div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="toolbar">
+      <input class="search" id="search" type="search" placeholder="搜索公司、代码或日期" aria-label="搜索研究报告">
+      <div class="filters" role="group" aria-label="按市场筛选">
+        <button class="filter" type="button" data-market="全部" aria-pressed="true">全部</button>
+        <button class="filter" type="button" data-market="A股" aria-pressed="false">A股</button>
+        <button class="filter" type="button" data-market="港股" aria-pressed="false">港股</button>
+        <button class="filter" type="button" data-market="美股" aria-pressed="false">美股</button>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>公司</th><th>市场</th><th>研究日期</th><th>版本</th><th>文档</th></tr></thead>
+        <tbody id="reports">
+<tr data-market="美股" data-search="airbnb abnb.us 美股 2026-11-28">
+  <td><strong>Airbnb</strong><span class="symbol">ABNB.US</span></td>
+  <td><span class="market market-美股">美股</span></td>
+  <td><time datetime="2026-11-28">2026-11-28</time></td>
+  <td>正式版</td>
+  <td class="actions"><a class="report-link" href="ABNB.US-2026-11-28.html">阅读报告</a><a class="source-link" href="ABNB.US-2026-11-28.md">源文件</a><span class="status">最新</span></td>
+</tr>
+<tr data-market="港股" data-search="腾讯控股 00700.hk 港股 2026-11-22">
+  <td><strong>腾讯控股</strong><span class="symbol">00700.HK</span></td>
+  <td><span class="market market-港股">港股</span></td>
+  <td><time datetime="2026-11-22">2026-11-22</time></td>
+  <td>正式版</td>
+  <td class="actions"><a class="report-link" href="00700.HK-2026-11-22.html">阅读报告</a><a class="source-link" href="00700.HK-2026-11-22.md">源文件</a><span class="status">最新</span></td>
+</tr>
+<tr data-market="A股" data-search="贵州茅台 600519.sh a股 2026-11-05">
+  <td><strong>贵州茅台</strong><span class="symbol">600519.SH</span></td>
+  <td><span class="market market-A股">A股</span></td>
+  <td><time datetime="2026-11-05">2026-11-05</time></td>
+  <td>正式版</td>
+  <td class="actions"><a class="report-link" href="600519.SH-2026-11-05.html">阅读报告</a><a class="source-link" href="600519.SH-2026-11-05.md">源文件</a><span class="status">最新</span></td>
+</tr>
+<tr data-market="A股" data-search="海康威视 002415.sz a股 2026-11-05">
+  <td><strong>海康威视</strong><span class="symbol">002415.SZ</span></td>
+  <td><span class="market market-A股">A股</span></td>
+  <td><time datetime="2026-11-05">2026-11-05</time></td>
+  <td>v2</td>
+  <td class="actions"><a class="report-link" href="002415.SZ-2026-09-29-v2.html">阅读报告</a><a class="source-link" href="002415.SZ-2026-09-29-v2.md">源文件</a><span class="status">最新</span></td>
+</tr>
+<tr data-market="A股" data-search="贵州茅台 600519.sh a股 2026-11-04">
+  <td><strong>贵州茅台</strong><span class="symbol">600519.SH</span></td>
+  <td><span class="market market-A股">A股</span></td>
+  <td><time datetime="2026-11-04">2026-11-04</time></td>
+  <td>正式版</td>
+  <td class="actions"><a class="report-link" href="600519.SH-2026-11-04.html">阅读报告</a><a class="source-link" href="600519.SH-2026-11-04.md">源文件</a></td>
+</tr>
+<tr data-market="A股" data-search="贵州茅台 600519.sh a股 2026-08-02">
+  <td><strong>贵州茅台</strong><span class="symbol">600519.SH</span></td>
+  <td><span class="market market-A股">A股</span></td>
+  <td><time datetime="2026-08-02">2026-08-02</time></td>
+  <td>正式版</td>
+  <td class="actions"><a class="report-link" href="600519.SH-2026-08-02.html">阅读报告</a><a class="source-link" href="600519.SH-2026-08-02.md">源文件</a></td>
+</tr>
+<tr data-market="港股" data-search="腾讯控股 00700.hk 港股 2026-08-02">
+  <td><strong>腾讯控股</strong><span class="symbol">00700.HK</span></td>
+  <td><span class="market market-港股">港股</span></td>
+  <td><time datetime="2026-08-02">2026-08-02</time></td>
+  <td>正式版</td>
+  <td class="actions"><a class="report-link" href="00700.HK-2026-08-02.html">阅读报告</a><a class="source-link" href="00700.HK-2026-08-02.md">源文件</a></td>
+</tr>
+<tr data-market="港股" data-search="泡泡玛特 09992.hk 港股 2026-08-02">
+  <td><strong>泡泡玛特</strong><span class="symbol">09992.HK</span></td>
+  <td><span class="market market-港股">港股</span></td>
+  <td><time datetime="2026-08-02">2026-08-02</time></td>
+  <td>正式版</td>
+  <td class="actions"><a class="report-link" href="09992.HK-2026-08-02.html">阅读报告</a><a class="source-link" href="09992.HK-2026-08-02.md">源文件</a><span class="status">最新</span></td>
+</tr>
+<tr data-market="港股" data-search="泡泡玛特 09992.hk 港股 2026-07-29">
+  <td><strong>泡泡玛特</strong><span class="symbol">09992.HK</span></td>
+  <td><span class="market market-港股">港股</span></td>
+  <td><time datetime="2026-07-29">2026-07-29</time></td>
+  <td>正式版</td>
+  <td class="actions"><a class="report-link" href="09992.HK-2026-07-29.html">阅读报告</a><a class="source-link" href="09992.HK-2026-07-29.md">源文件</a></td>
+</tr>
+        </tbody>
+      </table>
+      <p class="empty" id="empty">没有匹配的研究报告。</p>
+    </div>
+  </main>
+  <footer>研究资料仅供学习与分析，不构成投资建议。</footer>
+  <script>
+    const search = document.querySelector("#search");
+    const filters = [...document.querySelectorAll(".filter")];
+    const rows = [...document.querySelectorAll("#reports tr")];
+    const empty = document.querySelector("#empty");
+    let activeMarket = "全部";
+
+    function applyFilters() {
+      const query = search.value.trim().toLocaleLowerCase("zh-CN");
+      let visible = 0;
+      rows.forEach((row) => {
+        const marketMatches = activeMarket === "全部" || row.dataset.market === activeMarket;
+        const searchMatches = !query || row.dataset.search.includes(query);
+        row.hidden = !(marketMatches && searchMatches);
+        if (!row.hidden) visible += 1;
+      });
+      empty.style.display = visible ? "none" : "block";
+    }
+
+    search.addEventListener("input", applyFilters);
+    filters.forEach((button) => {
+      button.addEventListener("click", () => {
+        activeMarket = button.dataset.market;
+        filters.forEach((candidate) => candidate.setAttribute("aria-pressed", candidate === button));
+        applyFilters();
+      });
+    });
+  </script>
+</body>
+</html>

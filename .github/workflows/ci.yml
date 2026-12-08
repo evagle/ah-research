@@ -12,10 +12,12 @@ jobs:
       - name: Install
         run: uv sync --extra dev --extra ai --extra chat
       - name: Lint
-        run: uv run ruff check src tests
+        run: uv run ruff check src tests scripts/build_profiles_index.py
       - name: Format check
-        run: uv run ruff format --check src tests
+        run: uv run ruff format --check src tests scripts/build_profiles_index.py
       - name: Type check
         run: uv run mypy src
       - name: Unit tests
-        run: uv run pytest tests/unit tests/property --cov=ah_research
+        run: >-
+          uv run pytest tests/unit tests/property
+          tests/integration/test_build_profiles_index.py --cov=ah_research
