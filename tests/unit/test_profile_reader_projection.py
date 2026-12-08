@@ -24,6 +24,8 @@ def test_reader_projection_removes_machine_blocks_and_preserves_analysis() -> No
 
 **置信度:** 高
 
+**证据等级：High（公司数据）；Medium（市场共识）。**
+
 **管理层口径校核:** 收入数据与年报一致。
 
 **估值阻断:** 否
@@ -42,7 +44,7 @@ def test_reader_projection_removes_machine_blocks_and_preserves_analysis() -> No
 |---|---:|
 | 收入 | 130.4 |
 
-增长较快，但新品热度和海外履约仍需继续观察。
+增长较快，但新品热度和海外履约仍需继续观察。**证据等级：Medium。**
 """
 
     result = project_reader_markdown(source)
@@ -59,6 +61,7 @@ def test_reader_projection_removes_machine_blocks_and_preserves_analysis() -> No
     assert "2025年年报第20页" not in result.markdown
     assert "估值阻断" not in result.markdown
     assert "管理层否决" not in result.markdown
+    assert "证据等级" not in result.markdown
     assert {removal.category for removal in result.removals} >= {
         "html-comment",
         "reader-metadata",

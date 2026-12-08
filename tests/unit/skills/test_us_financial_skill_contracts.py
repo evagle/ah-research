@@ -96,9 +96,17 @@ def test_us_latest_report_analysis_contract_covers_airbnb_value_chain() -> None:
     assert independent < prior
 
 
-def test_value_profile_declares_us_latest_report_boundary() -> None:
+def test_value_profile_declares_us_latest_report_and_full_profile_boundaries() -> None:
     skill = read(SKILLS / "value-profile/SKILL.md")
 
     assert "references/us-latest-report-analysis.md" in skill
     assert "ABNB.US" in skill
-    assert "不自动输出完整美股估值profile或买卖建议" in skill
+    for phrase in (
+        "用户明确要求`完整profile`、`value-profile`或按本template分析时",
+        "Part 0–5",
+        "10年年度序列",
+        "不接入只支持A/H的交易、市场快照或估值数据源",
+        "High/Medium/Low/Manual review",
+        "个性化买卖建议仍需用户组合、成本和风险承受能力输入",
+    ):
+        assert phrase in skill

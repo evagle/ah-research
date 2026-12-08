@@ -1,0 +1,1591 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Airbnb（ABNB.US）价值投资研究</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202124;
+      --muted: #5f6368;
+      --line: #dfe3e7;
+      --soft: #f6f7f8;
+      --accent: #0b57d0;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #fff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+      letter-spacing: 0;
+    }
+    .page {
+      display: grid;
+      grid-template-columns: minmax(190px, 240px) minmax(0, 900px);
+      gap: 48px;
+      width: min(1240px, calc(100% - 48px));
+      margin: 0 auto;
+      padding: 40px 0 80px;
+    }
+    main { min-width: 0; }
+    h1, h2, h3, h4 {
+      line-height: 1.32;
+      letter-spacing: 0;
+      scroll-margin-top: 24px;
+    }
+    h1 { margin: 0 0 32px; font-size: 32px; }
+    h2 {
+      margin: 48px 0 18px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+      font-size: 24px;
+    }
+    h3 { margin: 32px 0 12px; font-size: 19px; }
+    h4 { margin: 24px 0 10px; font-size: 16px; }
+    p, ul, ol, blockquote { margin: 0 0 16px; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+    blockquote {
+      margin-left: 0;
+      padding: 8px 16px;
+      border-left: 3px solid var(--line);
+      color: var(--muted);
+    }
+    .signal-list {
+      margin: 0 0 16px;
+      padding-left: 12px;
+    }
+    .signal-item {
+      display: grid;
+      grid-template-columns: 8px minmax(0, 1fr);
+      column-gap: 10px;
+      align-items: start;
+      margin-bottom: 8px;
+    }
+    .signal-dot {
+      width: 8px;
+      height: 8px;
+      margin-top: 0.7em;
+      border-radius: 50%;
+      background: var(--signal-color);
+      transform: translateY(-50%);
+    }
+    .signal-positive { --signal-color: #188038; }
+    .signal-negative { --signal-color: #d93025; }
+    .signal-pending { --signal-color: #d99a00; }
+    code {
+      padding: 2px 5px;
+      border-radius: 3px;
+      background: var(--soft);
+      font-size: 0.9em;
+    }
+    pre { overflow: auto; padding: 16px; background: var(--soft); }
+    pre code { padding: 0; }
+    .toc {
+      position: sticky;
+      top: 24px;
+      align-self: start;
+      max-height: calc(100vh - 48px);
+      overflow: auto;
+      border-right: 1px solid var(--line);
+      padding-right: 20px;
+    }
+    .toc h2 {
+      margin: 0 0 12px;
+      padding: 0;
+      border: 0;
+      font-size: 15px;
+    }
+    .toc ul { margin: 0; padding: 0; list-style: none; }
+    .toc li { margin: 7px 0; line-height: 1.35; }
+    .toc a { color: var(--muted); text-decoration: none; }
+    .toc a:hover { color: var(--accent); }
+    .toc-level-1 { font-weight: 600; }
+    .toc-level-3 { padding-left: 12px; font-size: 14px; }
+    .toc-level-4 { padding-left: 24px; font-size: 13px; }
+    .table-scroll {
+      max-width: 100%;
+      margin: 18px 0 24px;
+      overflow-x: auto;
+    }
+    .table-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin: 18px 0 10px;
+    }
+    .table-meta {
+      flex: 0 0 auto;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td {
+      min-width: 96px;
+      padding: 9px 11px;
+      border: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--soft); font-weight: 600; }
+    td[rowspan] {
+      background: #fafafa;
+      font-weight: 600;
+      vertical-align: middle;
+    }
+    .hierarchy-table {
+      font-variant-numeric: tabular-nums;
+    }
+    .hierarchy-table th,
+    .hierarchy-table td {
+      border-width: 0 0 1px;
+    }
+    .hierarchy-table th {
+      border-top: 1px solid var(--ink);
+    }
+    .hierarchy-table th:nth-child(n + 2),
+    .hierarchy-table td:nth-child(n + 2) {
+      text-align: right;
+    }
+    .hierarchy-table .hierarchy-level-2 {
+      padding-left: 30px;
+      font-weight: 600;
+    }
+    .hierarchy-table .hierarchy-level-3 {
+      padding-left: 50px;
+    }
+    .hierarchy-table .hierarchy-group td {
+      background: #f8f9fa;
+      font-weight: 600;
+    }
+    .hierarchy-table.hierarchy-normal .hierarchy-group td,
+    .hierarchy-table.hierarchy-normal .hierarchy-level-2 {
+      font-weight: 400;
+    }
+    .hierarchy-table .hierarchy-subtotal td {
+      font-weight: 600;
+    }
+    .hierarchy-table .hierarchy-total td {
+      border-top: 1px solid var(--ink);
+      border-bottom: 3px double var(--ink);
+      font-weight: 700;
+    }
+    @media (max-width: 900px) {
+      .page {
+        display: block;
+        width: min(100% - 28px, 760px);
+        padding-top: 20px;
+      }
+      .toc {
+        position: static;
+        max-height: none;
+        margin-bottom: 32px;
+        padding: 0 0 20px;
+        border: 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .toc-level-3, .toc-level-4 { padding-left: 0; }
+      .table-heading { align-items: flex-start; }
+      h1 { font-size: 27px; }
+      h2 { font-size: 21px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <nav class="toc" aria-label="目录"><h2>目录</h2><ul><li class="toc-level-1"><a href="#section-1">Airbnb（ABNB.US）价值投资研究</a></li>
+<li class="toc-level-2"><a href="#section-2">Part 0 — 封面与执行摘要</a></li>
+<li class="toc-level-3"><a href="#section-3">执行摘要</a></li>
+<li class="toc-level-2"><a href="#section-4">2026 年专题 — 为什么市场更认可 Airbnb</a></li>
+<li class="toc-level-3"><a href="#section-5">2026.1 Q3 不是单点超预期，而是增长范围扩大</a></li>
+<li class="toc-level-3"><a href="#section-6">2026.2 产品与分发开始形成可量化反馈</a></li>
+<li class="toc-level-3"><a href="#section-7">2026.3 国际扩张从“潜力”变成增长贡献</a></li>
+<li class="toc-level-3"><a href="#section-8">2026.4 AI 首次同时影响成本与开发速度</a></li>
+<li class="toc-level-3"><a href="#section-9">2026.5 新业务提高增长久期，但还不是基础价值</a></li>
+<li class="toc-level-3"><a href="#section-10">2026.6 增长、利润与每股价值同时改善</a></li>
+<li class="toc-level-3"><a href="#section-11">2026.7 市场反应与估值变化</a></li>
+<li class="toc-level-3"><a href="#section-12">2026.8 重估因素的证据边界</a></li>
+<li class="toc-level-2"><a href="#section-13">Part 1 — 定性分析</a></li>
+<li class="toc-level-2"><a href="#section-14">§1 商业模式</a></li>
+<li class="toc-level-3"><a href="#section-15">§1.1 公司核心资产、主营产品和服务</a></li>
+<li class="toc-level-3"><a href="#section-16">§1.2 公司客户</a></li>
+<li class="toc-level-3"><a href="#section-17">§1.3 差异化</a></li>
+<li class="toc-level-3"><a href="#section-18">§1.4 盈利模式</a></li>
+<li class="toc-level-3"><a href="#section-19">§1.5 生意特性</a></li>
+<li class="toc-level-3"><a href="#section-20">§1.6 现金流状况</a></li>
+<li class="toc-level-3"><a href="#section-21">§1.7 已知优秀商业模式特性</a></li>
+<li class="toc-level-3"><a href="#section-22">§1.8 能力圈四问 — 看得懂的标准</a></li>
+<li class="toc-level-2"><a href="#section-23">§2 成长空间与天花板</a></li>
+<li class="toc-level-3"><a href="#section-24">§2.1 行业基本情况与竞争格局</a></li>
+<li class="toc-level-3"><a href="#section-25">§2.2 市场规模、增速与供需</a></li>
+<li class="toc-level-3"><a href="#section-26">§2.3 竞争对手营收净利对比</a></li>
+<li class="toc-level-3"><a href="#section-27">§2.4 行业与公司成长空间</a></li>
+<li class="toc-level-3"><a href="#section-28">§2.5 历史成长动力分解</a></li>
+<li class="toc-level-3"><a href="#section-29">§2.6 未来成长动力</a></li>
+<li class="toc-level-2"><a href="#section-30">§3 护城河分析</a></li>
+<li class="toc-level-3"><a href="#section-31">§3.1 定性：公司的护城河有哪些</a></li>
+<li class="toc-level-3"><a href="#section-32">§3.2 护城河来源因素分析</a></li>
+<li class="toc-level-3"><a href="#section-33">§3.3 产品差异化</a></li>
+<li class="toc-level-3"><a href="#section-34">§3.4 波特五力</a></li>
+<li class="toc-level-3"><a href="#section-35">§3.5 ROE／ROIC 分析</a></li>
+<li class="toc-level-3"><a href="#section-36">§3.6 ROE 杜邦分析</a></li>
+<li class="toc-level-3"><a href="#section-37">§3.7 毛利率分析</a></li>
+<li class="toc-level-3"><a href="#section-38">§3.8 护城河发展趋势与结论</a></li>
+<li class="toc-level-3"><a href="#section-39">§3.9 非护城河因素</a></li>
+<li class="toc-level-3"><a href="#section-40">§3.10 政府政策分析</a></li>
+<li class="toc-level-2"><a href="#section-41">§4 管理质量与企业文化</a></li>
+<li class="toc-level-3"><a href="#section-42">§4.pre 管理层与治理风险检查</a></li>
+<li class="toc-level-3"><a href="#section-43">§4.1 专注主业、眼光长远</a></li>
+<li class="toc-level-3"><a href="#section-44">§4.2 企业家评估：承诺与兑现</a></li>
+<li class="toc-level-3"><a href="#section-45">§4.3 企业家特征清单</a></li>
+<li class="toc-level-3"><a href="#section-46">§4.4 企业文化</a></li>
+<li class="toc-level-3"><a href="#section-47">§4.5 内部治理结构</a></li>
+<li class="toc-level-3"><a href="#section-48">§4.6 以股东利益为导向</a></li>
+<li class="toc-level-3"><a href="#section-49">§4.7 股权结构</a></li>
+<li class="toc-level-3"><a href="#section-50">§4.8 大股东与上市公司利益一致性检查</a></li>
+<li class="toc-level-4"><a href="#section-51">AI Lab：风险共担与上行分配</a></li>
+<li class="toc-level-2"><a href="#section-52">§5 风险分析</a></li>
+<li class="toc-level-3"><a href="#section-53">§5.1 产品和业务风险</a></li>
+<li class="toc-level-3"><a href="#section-54">§5.2 财务风险</a></li>
+<li class="toc-level-3"><a href="#section-55">§5.3 管理层风险</a></li>
+<li class="toc-level-3"><a href="#section-56">§5.4 造假风险</a></li>
+<li class="toc-level-3"><a href="#section-57">§5.5 成长风险</a></li>
+<li class="toc-level-2"><a href="#section-58">Part 2 — 定量分析：2016–2025 年度与 2026 年季度</a></li>
+<li class="toc-level-3"><a href="#section-59">十年核心表</a></li>
+<li class="toc-level-3"><a href="#section-60">2026 季度表</a></li>
+<li class="toc-level-3"><a href="#section-61">§Q1 盈利分析</a></li>
+<li class="toc-level-3"><a href="#section-62">§Q2 盈利能力</a></li>
+<li class="toc-level-3"><a href="#section-63">§Q3 盈利质量</a></li>
+<li class="toc-level-3"><a href="#section-64">§Q4 成长能力</a></li>
+<li class="toc-level-3"><a href="#section-65">§Q5 资产增速</a></li>
+<li class="toc-level-3"><a href="#section-66">§Q6 运营能力</a></li>
+<li class="toc-level-3"><a href="#section-67">§Q7 偿债能力</a></li>
+<li class="toc-level-3"><a href="#section-68">§Q8 现金流分析</a></li>
+<li class="toc-level-3"><a href="#section-69">§Q9 资产负债表结构分析</a></li>
+<li class="toc-level-3"><a href="#section-70">§Q10 简化利润表分析</a></li>
+<li class="toc-level-3"><a href="#section-71">§Q11 上下游分析</a></li>
+<li class="toc-level-3"><a href="#section-72">§Q12 定量分析总结</a></li>
+<li class="toc-level-2"><a href="#section-73">Part 3 — 未来</a></li>
+<li class="toc-level-3"><a href="#section-74">§3.1 未来市场可能的变化</a></li>
+<li class="toc-level-3"><a href="#section-75">§3.2 未来公司可能的变化</a></li>
+<li class="toc-level-3"><a href="#section-76">§3.3 未来净利润增长来源</a></li>
+<li class="toc-level-3"><a href="#section-77">§3.4 ROE 提高的空间和来源</a></li>
+<li class="toc-level-3"><a href="#section-78">§3.5 其他环境变化</a></li>
+<li class="toc-level-3"><a href="#section-79">§3.6 如果我是董事长</a></li>
+<li class="toc-level-2"><a href="#section-80">Part 4 — 买入阶段检查清单</a></li>
+<li class="toc-level-3"><a href="#section-81">§4.1 市场估值分析</a></li>
+<li class="toc-level-3"><a href="#section-82">§4.2 当前公司估值情况</a></li>
+<li class="toc-level-3"><a href="#section-83">§4.3 三年后净利润及估值</a></li>
+<li class="toc-level-3"><a href="#section-84">§4.4 公司基本面再分析</a></li>
+<li class="toc-level-3"><a href="#section-85">§4.5 负面清单 — 排雷风险</a></li>
+<li class="toc-level-3"><a href="#section-86">§4.6 基准日价格与仓位</a></li>
+<li class="toc-level-3"><a href="#section-87">§4.7 买入后加仓／持有预案</a></li>
+<li class="toc-level-3"><a href="#section-88">§4.8 买入前最终检查</a></li>
+<li class="toc-level-3"><a href="#section-89">§4.9 心理偏误核查</a></li>
+<li class="toc-level-2"><a href="#section-90">Part 5 — 持有阶段检查清单</a></li>
+<li class="toc-level-3"><a href="#section-91">§5.1 组合健康检查</a></li>
+<li class="toc-level-3"><a href="#section-92">§5.2 持续关注经营状况</a></li>
+<li class="toc-level-3"><a href="#section-93">§5.3 是否触发卖出标准</a></li>
+<li class="toc-level-3"><a href="#section-94">§5.4 卖出动作心理偏误核查</a></li>
+<li class="toc-level-3"><a href="#section-95">§5.5 是否触发新的买入标准</a></li>
+<li class="toc-level-2"><a href="#section-96">独立分析结论</a></li>
+<li class="toc-level-2"><a href="#section-97">用户既有分析交叉验证</a></li>
+<li class="toc-level-2"><a href="#section-98">证据索引</a></li>
+<li class="toc-level-3"><a href="#section-99">SEC 与公司一手资料</a></li>
+<li class="toc-level-3"><a href="#section-100">市场与独立证据</a></li>
+<li class="toc-level-2"><a href="#section-101">研究边界</a></li></ul></nav>
+<main><h1 id="section-1">Airbnb（ABNB.US）价值投资研究</h1>
+<p>观察日：2026-11-28</p>
+<p>最新财报：2026Q3 Form 10-Q（未经审计，报告期截至 2026-09-30）</p>
+<p>审计基准：2025 Form 10-K</p>
+<p>历史窗口：2016–2025 十个年度数据点，外加 2026Q1–Q3；2016 来自 2020 S-1 历史选摘，采用 ASC 605，不能与 2017 年起的 ASC 606 完全等同。</p>
+<h2 id="section-2">Part 0 — 封面与执行摘要</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>生意类型</td>
+<td>全球双边住宿平台，正在向酒店、体验、服务和旅行规划扩展</td>
+</tr>
+<tr>
+<td>当前判断</td>
+<td>好生意、较强公司、价格不便宜</td>
+</tr>
+<tr>
+<td>护城河</td>
+<td>中等偏宽；独特非标供给、品牌、全球密度和信任基础设施相互增强</td>
+</tr>
+<tr>
+<td>财务质量</td>
+<td>2022 年后盈利和自由现金流明显改善，资本开支很低；SBC 仍高</td>
+</tr>
+<tr>
+<td>2026Q3 变化</td>
+<td>间夜与座位数 +16%，GBV +21%，收入 +19%，全年指引上调</td>
+</tr>
+<tr>
+<td>市场认可</td>
+<td>财报次日约 +11.7%；截至 11 月 27 日仍较财报前高约 5.3%，但已回吐部分涨幅</td>
+</tr>
+<tr>
+<td>估值</td>
+<td>约 32.8 倍 TTM P/E、6.8 倍 EV/收入、4.7% FCF 收益率；高于传统 OTA</td>
+</tr>
+<tr>
+<td>最大正面变化</td>
+<td>核心业务、扩张市场、App、新客和利润同时加速，降低“成熟低增长平台”担忧</td>
+</tr>
+<tr>
+<td>最大风险</td>
+<td>高估值、创始人控制、关联 AI Lab 交易、新业务经济性未披露、监管与竞争</td>
+</tr>
+<tr>
+<td>行动姿态</td>
+<td>现有股东可持有并等待兑现；按 50% 安全边际纪律，当前不是理想新建仓价</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="section-3">执行摘要</h3>
+<p><strong>好生意：是</strong></p>
+<blockquote>
+<p>Airbnb 以轻资产方式连接分散房东与全球旅行者，预订先收取服务费、履约后确认收入。平台不承担大部分住宿资产，却控制搜索、支付、评价、客服与纠纷处理，因而具备高毛利、低资本开支和较强现金生成能力。</p>
+</blockquote>
+<ul>
+<li>正面：2016–2025 年 GBV 从 139 亿美元增至 913 亿美元，复合增速约 23%。</li>
+<li>正面：2025 年毛利率约 83%，FCF 46.1 亿美元，资本开支仅 0.33 亿美元。</li>
+<li>待验证：酒店、服务与体验仍未披露收入、毛利、获客成本和复购率。</li>
+<li>负面：监管可直接限制房源，搜索与流量入口也面临 Booking、Expedia、Google 和 AI 代理竞争。</li>
+</ul>
+<p><strong>护城河：中等偏宽，趋势改善</strong></p>
+<blockquote>
+<p>护城河来自独特供给、全球需求密度、品牌直接流量、评价与支付信任体系的组合。它足以支持高于传统 OTA 的利润率和增长预期，但不能阻止酒店平台、搜索入口和监管者削弱供给或提高获客成本。</p>
+</blockquote>
+<ul>
+<li>正面：非标住宅供给难以被酒店 OTA 完整复制，独立房东也需要聚合、支付和客服能力。</li>
+<li>正面：App 间夜占比从 2025Q3 的 62%升至 2026Q3 的 66%，App 间夜同比增长 29%。</li>
+<li>正面：扩张市场间夜增速达到近三年最快，新客增长 13%，为 2022 年初以来最强。</li>
+<li>待验证：营销费用 2026 年前三季度同比增长 26%，直接流量增强尚未转化为费用率下降。</li>
+</ul>
+<p><strong>管理层：执行力强，治理需折价</strong></p>
+<blockquote>
+<p>Brian Chesky 主导的产品与组织重构正在提高发布速度、客服效率和增长，但创始人集团 80.6% 的投票权、20:1 双层股权和 2026 年 AI Lab 关联交易使普通股东缺乏制衡。</p>
+</blockquote>
+<ul>
+<li>正面：Q3 发布 50 多项产品与功能，同比增加近 70%。</li>
+<li>正面：AI 无人工解决约 40% 的全部客服问题，单次预订客服成本下降超过 17%。</li>
+<li>负面：2026 年 4 月创始人及董事高管集团控制 80.6% 投票权。</li>
+<li>负面：Airbnb 以 710 万美元出售部分 IP 给 Chesky 控制的 AI Lab；虽经独立特别委员会批准，定价公允性和长期利益归属仍需跟踪。</li>
+</ul>
+<p><strong>财报排雷：通过，但有四个重要调整项</strong></p>
+<blockquote>
+<p>2023–2025 年累计 CFO 130.5 亿美元，高于累计净利润 99.5 亿美元，利润现金质量通过。2023 年净利润包含约 29 亿美元递延税资产估值准备释放，2020 年巨额 SBC、客户资金和预订时点也会扭曲单年比较。</p>
+</blockquote>
+<ul>
+<li>正面：2023–2025 年 CFO/净利润约 131%，同期资本开支合计仅 1.14 亿美元。</li>
+<li>正面：2024–2025 年回购使 GAAP 稀释加权股数由 6.45 亿降至 6.23 亿。</li>
+<li>负面：2025 年 SBC 15.9 亿美元，占收入 13.0%；2026 年前三季度仍为 13.6 亿美元。</li>
+<li>待验证：RNPL 将 GBV 记录提前于部分收入和现金，季度 take rate 与 FCF 不宜机械年化。</li>
+</ul>
+<p><strong>能力圈：可以理解，但新业务仍在圈外</strong></p>
+<blockquote>
+<p>核心住宿平台可以用间夜、ADR、GBV、take rate、费用率和 FCF 跟踪；酒店、体验、服务及 AI 旅行代理尚无独立经济性披露，只应视为选择权。</p>
+</blockquote>
+<ul>
+<li>正面：住宿仍贡献绝大部分可量化业务，核心漏斗清晰。</li>
+<li>正面：公司按季度披露 Nights and Seats、GBV、ADR、收入、FCF 与稀释股数。</li>
+<li>待验证：新业务收入、贡献利润、CAC、留存和交叉购买基准未披露。</li>
+</ul>
+<p><strong>投资论点：质量改善已被市场部分定价</strong></p>
+<blockquote>
+<p>2026Q3 的真正变化不是一季超预期，而是核心市场、扩张市场、新客、App、利润率和资本回报同时改善。它们共同构成 supported possible re-rating factor；当前约 33 倍 TTM P/E 已反映相当一部分执行成功。</p>
+</blockquote>
+<ul>
+<li>正面：财报前收盘约 170.13 美元，次日约 189.99 美元，市场直接上修预期。</li>
+<li>正面：全年收入增速指引升至 high teens，调整后 EBITDA 利润率升至约 36%。</li>
+<li>正面：新增 120 亿美元回购授权，期末完全摊薄股数两年下降约 5.6%。</li>
+<li>负面：观察价约 179.16 美元，仍高于 25 倍经营净利的保守估值锚。</li>
+</ul>
+<p><strong>三项主要风险</strong></p>
+<ol>
+<li>市场把新业务和 AI 选择权提前资本化，但它们尚无独立收入与单位经济性。</li>
+<li>双层股权和 AI Lab 关联交易削弱普通股东治理保护。</li>
+<li>短租监管、酒店与 OTA 竞争、搜索入口变化可能同时压缩供给和提高获客成本。</li>
+</ol>
+<h2 id="section-4">2026 年专题 — 为什么市场更认可 Airbnb</h2>
+<h3 id="section-5">2026.1 Q3 不是单点超预期，而是增长范围扩大</h3>
+<p>Q3 Nights and Seats Booked 为 1.550 亿，同比增长 16%；GBV 277 亿美元，同比增长 21%；收入 48.69 亿美元，同比增长 19%。北美、EMEA、拉美和亚太均加速，扩张市场 origin nights 增速达到近三年最快。收入不仅高于 LSEG 的 47.5 亿美元共识，公司还把全年收入增速从“至少 mid-teens”提高到“high teens”。</p>
+<h3 id="section-6">2026.2 产品与分发开始形成可量化反馈</h3>
+<p>App 间夜同比增长 29%，占总间夜 66%，高于一年前的 62%；首次预订用户增长 13%，是 2022 年初以来最快。Neighborhood pages 在巴黎实验中带来预订提升，计划扩至 1,500 个街区；多房源日历早期使用率接近四分之一的合资格房东。产品变化已通过采用率和预订指标出现反馈，但公司尚未披露 App 用户的 CAC、复购率或实验净增量。</p>
+<h3 id="section-7">2026.3 国际扩张从“潜力”变成增长贡献</h3>
+<p>印度 origin nights 增长超过 60%，首次预订用户增长超过 80%；日本 origin nights 增长 low-20s，新客约增长 35%；巴西 origin nights 与新客均增长超过 30%。本地支付、营销和供给适配正在扩大平台密度。绝对规模和市场份额仍未披露，因此不能把高增长率直接等同于已建立护城河。</p>
+<h3 id="section-8">2026.4 AI 首次同时影响成本与开发速度</h3>
+<p>约 40% 的全部客服问题无需人工解决，高于 Q2 的约三分之一；客服成本／预订同比下降超过 17%，且公司称主要由 AI assistant 改进推动。Q3 发布 50 多项产品与功能，同比增加近 70%。这是 AI 从叙事转为经营证据的关键变化，但没有披露模型成本、满意度、转人工后的解决率或预订转化实验。</p>
+<h3 id="section-9">2026.5 新业务提高增长久期，但还不是基础价值</h3>
+<p>Hotels 已进入 60 多个目的地，仍只占 single-digit nights；约 35% 的 hotel-first 客人在一年内随后预订 home。Services 新增杂货配送、租车、洗衣、餐食配送及装备租赁；Amex Travel 合作可展示超过 100 万 Airbnb 房源。公司计划 2027 年上半年推出 AI travel agent。上述动作让 Airbnb 更像综合旅行入口，但没有独立收入、毛利和 CAC，估值中只能作为选择权。</p>
+<h3 id="section-10">2026.6 增长、利润与每股价值同时改善</h3>
+<p>Q3 营业利润 20.21 亿美元，同比增长 24%；净利润 18.90 亿美元，同比增长 38%；调整后 EBITDA 25.09 亿美元，利润率 52%；TTM FCF 49.04 亿美元。Q3 回购 7.12 亿美元，完全摊薄股数由 2024 年 9 月的 6.65 亿降至 2026 年 9 月的 6.28 亿。新增 120 亿美元回购授权约相当于观察日市值的 11%，但授权不等于执行。</p>
+<h3 id="section-11">2026.7 市场反应与估值变化</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align:right">财报前／观察值</th>
+<th>读法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11 月 5 日收盘</td>
+<td style="text-align:right">$170.13</td>
+<td>财报前定价</td>
+</tr>
+<tr>
+<td>11 月 6 日收盘</td>
+<td style="text-align:right">$189.99</td>
+<td>次日约 +11.7%</td>
+</tr>
+<tr>
+<td>11 月 9 日盘中高点</td>
+<td style="text-align:right">$197.87</td>
+<td>52 周高点</td>
+</tr>
+<tr>
+<td>11 月 27 日收盘</td>
+<td style="text-align:right">约 $179.16</td>
+<td>较财报前仍约 +5.3%，较次日高位已回落</td>
+</tr>
+<tr>
+<td>市值</td>
+<td style="text-align:right">约 $105.3B</td>
+<td>使用基本流通股口径</td>
+</tr>
+<tr>
+<td>企业价值</td>
+<td style="text-align:right">约 $95.1B</td>
+<td>市值减 2026Q3 公司现金投资、加长期债务的近似值</td>
+</tr>
+<tr>
+<td>TTM P/E</td>
+<td style="text-align:right">约 32.8x</td>
+<td>TTM NI 约 $3.207B</td>
+</tr>
+<tr>
+<td>EV／TTM 收入</td>
+<td style="text-align:right">约 6.8x</td>
+<td>TTM 收入 $13.933B</td>
+</tr>
+<tr>
+<td>FCF 收益率</td>
+<td style="text-align:right">约 4.7%</td>
+<td>TTM FCF $4.904B／市值</td>
+</tr>
+</tbody>
+</table></div>
+<p>Reuters 报道的 12 个月远期 P/E 为 31.86 倍，高于 Booking 的 18.31 倍、Expedia 的 15.97 倍和 TripAdvisor 的 23.8 倍。市场已经把 Airbnb 视为增长更快、资产更轻、拥有独特供给的平台，而不是普通 OTA。财报后多家券商上调目标价也证明预期中枢上移；不同聚合器的分析师数量与更新时间不一致，不把平均目标价变化当成严格可比序列。</p>
+<h3 id="section-12">2026.8 重估因素的证据边界</h3>
+<p>最有证据的触发因素是收入高于共识、全年指引上调和所有主要区域加速。AI 效率、酒店、新服务、Amex 合作和回购是 supported possible re-rating factors：它们提高了未来增长与每股价值的可信度，但不能把 11.7% 的涨幅精确分配给任何单项。股价随后回吐部分涨幅，也说明永久性估值中枢尚未确立。</p>
+<h2 id="section-13">Part 1 — 定性分析</h2>
+<h2 id="section-14">§1 商业模式</h2>
+<h3 id="section-15">§1.1 公司核心资产、主营产品和服务</h3>
+<p>核心资产不是房产，而是全球房源供给、旅行需求、品牌、评价数据、支付与信任体系。公司向旅客提供 homes、rooms、hotels、experiences 和 services，向房东提供发布、定价、日历、支付、保险、客服与需求分发。2025 年 10-K 披露平台累计已有超过 500 万房东、超过 25 亿人次旅客抵达，覆盖 220 多个国家和地区。2026 年酒店和服务扩展了品类，但住宿仍是收入主体。</p>
+<h3 id="section-16">§1.2 公司客户</h3>
+<p>客户包括旅客与房东两侧。旅客需要更多空间、厨房、家庭或团队场景、地方体验和非标准目的地；房东需要全球需求、支付、信任、保险与客服。酒店和专业房东增加供给标准化程度，也会提高与 Booking 和 Expedia 的正面竞争。</p>
+<h3 id="section-17">§1.3 差异化</h3>
+<p>Airbnb 的差异化首先是独特住宅供给，其次是品牌直接访问和跨境信任基础设施。传统 OTA 在酒店深度、忠诚计划和商务旅行上更强；Airbnb 在家庭、团体、长住和非酒店目的地更具差异。Hotels 补充供给空白，但也可能稀释“独特住宿”定位。</p>
+<h3 id="section-18">§1.4 盈利模式</h3>
+<p>收入主要是预订服务费。GBV 在预订时记录，收入通常在入住时确认；旅客资金与应付房东资金在资产负债表中对称出现，不是自由现金。2026 年 RNPL 进一步改变预订、付款和收入时点，季度 implied take rate 不能当合同费率。</p>
+<h3 id="section-19">§1.5 生意特性</h3>
+<p>这是低资本开支、跨境、季节性强且受监管约束的双边平台。供给分散降低单一供应商风险，网络密度提高匹配效率；但城市法规可以一次性移除大量房源，安全事故和客服失败也会迅速伤害品牌。</p>
+<h3 id="section-20">§1.6 现金流状况</h3>
+<p>2023–2025 年 CFO 分别为 38.84 亿、45.18 亿和 46.46 亿美元，三年合计约为净利润的 131%。同期资本开支合计仅 1.14 亿美元，FCF 接近 CFO。现金流受预订和入住时点影响，应优先看 TTM 而非单季。</p>
+<h3 id="section-21">§1.7 已知优秀商业模式特性</h3>
+<p>轻资产、高毛利、低资本开支、先收款、分散供给、全球需求和品牌直接入口均属优点。反面是平台必须持续投入产品、客服、保险、监管和营销；SBC 也是长期真实成本。</p>
+<h3 id="section-22">§1.8 能力圈四问 — 看得懂的标准</h3>
+<p><strong>① 公司靠销售什么商品/服务获取利润?</strong> 通过撮合住宿、酒店、体验和服务预订收取服务费。核心住宿收入可以用间夜、ADR、GBV 和 take rate 解释。</p>
+<p><strong>② 客户为何从它这里采购, 不选其他机构?</strong> 旅客获得独特房源和全球覆盖，房东获得需求、支付、评价、保险与客服。品牌和平台密度降低双方搜索与信任成本。</p>
+<p><strong>③ 资本天性逐利, 为什么别的资本没抢走它的份额或逼它降利?</strong> 非标供给、跨境支付、评价历史和品牌需要多年积累；单纯补贴无法快速复制全球密度。但酒店供给和流量入口仍可被 Booking、Expedia、Google 与 AI 代理争夺。</p>
+<p><strong>④ 假设同行/巨头挟巨资参与竞争, 它能否保住乃至扩张份额?</strong> 在独特住宅与家庭场景中较可能保住优势；在酒店、体验和旅行规划中尚未证明。核心业务在能力圈内，新业务只按选择权处理。</p>
+<h2 id="section-23">§2 成长空间与天花板</h2>
+<h3 id="section-24">§2.1 行业基本情况与竞争格局</h3>
+<p>Airbnb 同时处在全球住宿、短租和在线旅行市场。Booking 与 Expedia 在酒店和忠诚计划上强，酒店直销掌握会员权益，Google 控制搜索入口，生成式 AI 可能改变发现和预订界面。Booking Holdings 的官方 2025 factsheet 披露约 12 亿间夜、约 420 万处 alternative accommodations 和 3,300 万+可报告 listings，说明 Booking 在需求规模和非酒店供给上都是实质竞争者。Airbnb 的独特供给与直接品牌访问降低可替代性，但竞争正在从“短租平台”扩展为“谁拥有旅行入口”。</p>
+<h3 id="section-25">§2.2 市场规模、增速与供需</h3>
+<p>公司 S-1 曾估算 2019 年住宿、长期住宿和体验的总可服务市场为数万亿美元，但该估算陈旧且定义宽，不作为当前估值输入。更可靠的公司自身尺度是：GBV 从 2016 年 139 亿美元增长到 2025 年 913 亿美元，平台仍可通过国际渗透、城市供给和新垂类扩大。Airbnb 2025 年的 5.33 亿 Nights and Seats 低于 Booking Holdings 披露的约 12 亿 room nights；两者产品、取消、体验座位和品牌合并口径不同，不能直接换算全球份额，但足以否定“Airbnb 已在所有线上住宿维度占绝对主导”的强结论。</p>
+<h3 id="section-26">§2.3 竞争对手营收净利对比</h3>
+<p>Airbnb 的估值显著高于 Booking、Expedia 和 TripAdvisor，反映市场对其独特供给、增长和现金流的溢价。Booking Holdings 2025 年 gross travel bookings 为 1,861 亿美元、room nights 约 12 亿，均大于 Airbnb 的 913 亿美元 GBV 和 5.33 亿 Nights and Seats；Booking 的 alternative accommodations 规模也表明其已越过“只做酒店”的旧边界。由于各公司总额／净额收入、取消、支付、体验座位和营销口径不同，本版不把这些数字直接换算为市场份额。</p>
+<h3 id="section-27">§2.4 行业与公司成长空间</h3>
+<p>核心增长来自更多间夜、ADR 与国际渗透；第二层来自酒店补供给和 App 直接入口；第三层来自体验、服务与 AI 旅行代理。三年可预测半径主要由核心住宿支撑，新业务不进入基准利润预测。</p>
+<h3 id="section-28">§2.5 历史成长动力分解</h3>
+<p>2016–2025 年 Nights 复合增长约 17%，GBV 约 23%，收入约 25%。增长由交易量、ADR／结构和 take rate 共同驱动；2020 年疫情造成断点，2021–2022 年恢复期不可外推。</p>
+<h3 id="section-29">§2.6 未来成长动力</h3>
+<p>未来三年最可信的动力是扩张市场、核心转化率、App 占比和酒店补充；AI 客服先贡献成本，AI travel agent、services 和 experiences 仍需收入与留存证据。若营销费用率不能下降，增长质量会低于当前市场预期。</p>
+<h2 id="section-30">§3 护城河分析</h2>
+<h3 id="section-31">§3.1 定性：公司的护城河有哪些</h3>
+<p>独特供给、品牌、双边网络、评价与信任、全球支付和客服共同构成护城河。任何单项都不是绝对壁垒，组合与多年数据积累才有价值。</p>
+<h3 id="section-32">§3.2 护城河来源因素分析</h3>
+<p>房东越多，旅客匹配更好；旅客越多，房东收入机会更高。评价、身份、支付与纠纷历史降低陌生人交易风险。品牌和 App 直接访问减少对付费搜索的依赖，但 2026 年营销费用仍快于收入增长，尚不能确认 CAC 已下降。</p>
+<h3 id="section-33">§3.3 产品差异化</h3>
+<p>Airbnb 的住宅、空间、厨房、长住和地方属性明显区别于标准酒店。Hotels 和 Services 扩大使用频率，却也更接近 OTA 的同质竞争。</p>
+<h3 id="section-34">§3.4 波特五力</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>力量</th>
+<th>强度</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>现有竞争</td>
+<td>高</td>
+<td>Booking、Expedia、酒店直销、区域短租与搜索平台并存</td>
+</tr>
+<tr>
+<td>新进入者</td>
+<td>中</td>
+<td>技术入口可进入，全球供给、信任和支付难复制</td>
+</tr>
+<tr>
+<td>供应商议价</td>
+<td>中</td>
+<td>房东分散，但优质城市房源可多平台上架</td>
+</tr>
+<tr>
+<td>客户议价</td>
+<td>高</td>
+<td>旅客可比价，切换成本低</td>
+</tr>
+<tr>
+<td>替代品</td>
+<td>高</td>
+<td>酒店、朋友家、长期租赁与线下旅行均可替代</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="section-35">§3.5 ROE／ROIC 分析</h3>
+<p>IPO 前负权益和 2020 年巨额 SBC 使长期 ROE 不可比；2023 年递延税收益又抬高净利。对 Airbnb 更有意义的是经营利润率、FCF／投入资本和每股稀释。2024–2025 年经营利润率约 23%，FCF 利润率 40%和 38%。</p>
+<h3 id="section-36">§3.6 ROE 杜邦分析</h3>
+<p>不以 ROE 作为主要护城河证据。资产中包含大量代客户持有资金，权益又被回购与 SBC 同时影响，杜邦分解容易误导。</p>
+<h3 id="section-37">§3.7 毛利率分析</h3>
+<p>毛利率从 2016 年约 75%升至 2024–2025 年约 83%，反映规模与支付、客服效率改善。高毛利是平台模式结果，不等于竞争消失；营销、产品开发、保险和客服仍是必要成本。</p>
+<h3 id="section-38">§3.8 护城河发展趋势与结论</h3>
+<p>结论为<strong>中等偏宽、2026 年趋势改善</strong>。App、新客、国际扩张和客服效率增强组合壁垒；酒店与 AI 入口扩张也把公司带入更强竞争区。只有核心业务继续增长且营销费用率稳定或下降，才可升级为宽护城河。</p>
+<h3 id="section-39">§3.9 非护城河因素</h3>
+<p>单季股价上涨、回购授权、疫情后恢复和汇率顺风都不是护城河。管理层叙事与发布数量也必须转化为留存、单位经济和现金流。</p>
+<h3 id="section-40">§3.10 政府政策分析</h3>
+<p>地方短租许可、租期限制、税收、数据共享、房东注册、消费者保护和支付规则可限制供给或提高成本。监管是结构性折价，不是一次性噪声。</p>
+<h2 id="section-41">§4 管理质量与企业文化</h2>
+<h3 id="section-42">§4.pre 管理层与治理风险检查</h3>
+<p>未发现审计否定意见、已证实资金占用或财务造假处罚。治理风险主要是创始人超额投票权、同一人兼任 CEO 与董事长、AI Lab 关联交易及 10b5-1 减持计划。它们不构成已证实侵占，但足以要求估值折价和持续核验。</p>
+<h3 id="section-43">§4.1 专注主业、眼光长远</h3>
+<p>公司长期围绕旅行平台、支付、信任和供给扩张，未进行重资产跨界。2026 年新增酒店、服务和 AI 代理仍与旅行主业相关，但 AI Lab 的外部所有权安排使部分技术价值可能在上市公司之外积累。</p>
+<h3 id="section-44">§4.2 企业家评估：承诺与兑现</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>时点</th>
+<th>管理层承诺／目标</th>
+<th>后续结果</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2021–2022</td>
+<td>简化核心业务并提高效率</td>
+<td>2022 年转为 GAAP 盈利，FCF 34.1 亿美元</td>
+<td>兑现</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>改善服务质量与价格透明</td>
+<td>清理低质量房源、继续推出 total price 与 host 工具</td>
+<td>基本兑现</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>扩大核心市场以外增长</td>
+<td>2025–2026 扩张市场持续快于核心</td>
+<td>兑现中</td>
+</tr>
+<tr>
+<td>2025</td>
+<td>重启 Experiences、Services 并扩酒店</td>
+<td>2026 年供给和采用增长，但经济性未披露</td>
+<td>只兑现产品里程碑</td>
+</tr>
+<tr>
+<td>2026Q2</td>
+<td>全年收入至少 mid-teens、EBITDA margin 至少 35.5%</td>
+<td>Q3 上调至 high teens 和约 36%</td>
+<td>超预期</td>
+</tr>
+</tbody>
+</table></div>
+<p>公司不持续发布年度绝对收入目标，不能机械构造五年同口径 gap。现有记录显示核心执行较强，新业务盈利承诺仍未经过完整周期验证。</p>
+<h3 id="section-45">§4.3 企业家特征清单</h3>
+<p>Chesky 的优点是产品参与深、叙事一致、愿意在疫情后重构成本和产品；风险是权力集中、个人品牌与公司治理边界模糊。AI Lab 交易是判断其是否真正以全体股东利益为先的关键后续样本。</p>
+<h3 id="section-46">§4.4 企业文化</h3>
+<p>文化强调设计、主人翁意识、快速发布和对 host／guest 的端到端体验。2026 年产品发布与 AI 客服效率支持执行文化改善；服务事故、监管争议和客服质量仍是文化是否落地的反证渠道。</p>
+<h3 id="section-47">§4.5 内部治理结构</h3>
+<p>Class A 每股一票、Class B 每股二十票、Class C/H 无投票权。2026 年 4 月现任董事高管集团持有约 80.6% 投票权，三位创始人受 Founder Voting Agreement 约束。独立董事和委员会存在，但普通股东难以改变控制权。</p>
+<h3 id="section-48">§4.6 以股东利益为导向</h3>
+<p>2022 年以来公司持续回购，2026Q3 又授权新增 120 亿美元；fully diluted share count 从 2024Q3 的 6.65 亿降至 2026Q3 的 6.28 亿，说明回购已超过 SBC 稀释。公司不分红，SBC 仍将部分股东现金回报转化为员工薪酬。</p>
+<h3 id="section-49">§4.7 股权结构</h3>
+<p>2026 年 4 月 Chesky、Blecharczyk、Gebbia 的投票权分别约 31.9%、31.1%和 17.6%。经济持股与投票权不对称，控制权稳定有利于长期投入，也提高关联交易和接班风险。</p>
+<h3 id="section-50">§4.8 大股东与上市公司利益一致性检查</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>渠道</th>
+<th>状态</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>资金占用</td>
+<td>否</td>
+<td>未见已证实占用</td>
+</tr>
+<tr>
+<td>关联采购／销售</td>
+<td>有异常迹象</td>
+<td>AI Lab 以 710 万美元购买部分 IP，并给予 Airbnb 未来投资权和内部许可</td>
+</tr>
+<tr>
+<td>商标／品牌授权</td>
+<td>否</td>
+<td>未见创始人向公司收取核心品牌费</td>
+</tr>
+<tr>
+<td>关联担保</td>
+<td>否</td>
+<td>未见重大关联担保</td>
+</tr>
+<tr>
+<td>长期预付款</td>
+<td>否</td>
+<td>未见对创始人实体的重大长期预付</td>
+</tr>
+<tr>
+<td>控制权与分红权差异</td>
+<td>有异常迹象</td>
+<td>20:1 双层投票权与无投票权股份</td>
+</tr>
+</tbody>
+</table></div>
+<p>AI Lab 安排经独立且无利害关系董事特别委员会批准，当前证据不足以认定利益输送；交易价格、公允性意见、未来融资权和 IP 许可范围仍未充分披露。</p>
+<h4 id="section-51">AI Lab：风险共担与上行分配</h4>
+<p>据 The Information 援引知情人士，Chesky 迄今以个人资金支持 AI Lab，并计划继续出资；Airbnb 的 SEC 文件确认他拥有控制性股权，但未披露个人出资金额或具有约束力的后续承诺。这种结构有明显的资本配置合理性：高不确定性的模型和交互研发若失败，主要早期资本损失由 Chesky 承担，而不是由 Airbnb 股东为开放式多元化试错买单。Airbnb 同时保留未来融资的参投权和部分技术的内部使用许可，可在项目经过验证后再投入资本。</p>
+<p>但这项选择权不等于 Airbnb 已经获得未来上行。现有披露没有说明 Airbnb 被保证可买入的股权比例、投资定价或估值上限，也没有披露按比例跟投、优先购买或反稀释条款。内部使用许可的期限、独家性、费用、商业化和转授权范围同样未知。若 AI Lab 在 Airbnb 参投前已大幅升值，Airbnb 可能只能以更高估值购买未知比例的股份，并通过许可获得经营收益，而早期股权升值主要归属于 Chesky 的私人持股。</p>
+<p><strong>结论：这是“下行保护较好、上行分享机制待披露”的风险隔离安排。战略上具有合理性，治理上仍需核验公允定价、可投资比例和许可边界；不触发已证实侵占否决。</strong></p>
+<h2 id="section-52">§5 风险分析</h2>
+<h3 id="section-53">§5.1 产品和业务风险</h3>
+<p>核心风险是城市监管缩减供给、平台安全事故损害信任、Hotels／Services 扩张稀释聚焦、AI 入口截流，以及 Booking／Expedia 用忠诚计划和酒店深度竞争。Booking 已披露约 420 万处 alternative accommodations，不能再把其视为只在标准酒店侧竞争。</p>
+<h3 id="section-54">§5.2 财务风险</h3>
+<p>净现金和 FCF 充裕，偿债风险低。更现实的财务风险是 SBC、回购价格过高、客户资金被误当自由现金、税项波动和 RNPL 改变现金时点。IRS 对 2013 年向子公司出售国际 IP 的估值提出 13 亿美元税款及罚息主张，金额比现有准备高出超过 10 亿美元；Airbnb 已向美国税务法院申请重新裁定。该争议尚未定案，但若 IRS 胜诉，可能形成显著现金支出。</p>
+<h3 id="section-55">§5.3 管理层风险</h3>
+<p>创始人控制与 AI Lab 交易是主要治理风险；Chesky 的 10b5-1 计划最多出售 315 万股本身不证明看空，但需与控制权和长期激励共同观察。</p>
+<h3 id="section-56">§5.4 造假风险</h3>
+<p>审计意见无重大异常，现金流长期可复核。风险点是非 GAAP EBITDA 排除 SBC、2023 税收收益抬高净利、客户资金规模大和季度 take rate 时点错配；现有证据不支持造假结论。</p>
+<h3 id="section-57">§5.5 成长风险</h3>
+<p>2026Q3 加速可能受汇率、世界杯和营销投入影响。若核心间夜回落到中个位数、新客与 App 增长不能维持、或新业务只增加成本，当前估值将面临利润与倍数双重下修。</p>
+<h2 id="section-58">Part 2 — 定量分析：2016–2025 年度与 2026 年季度</h2>
+<p>金额除每股数据外均为十亿美元；Nights 为百万。2016 年财务值来自 S-1 历史选摘，收入按 ASC 605；2017 年已按 ASC 606 重列。2020–2021 年 CFO 使用 2022 10-K 修订值。2025 年 KPI 名称从 Nights and Experiences 改为 Nights and Seats，纳入 services seats。</p>
+<h3 id="section-59">十年核心表</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>年度</th>
+<th style="text-align:right">Revenue</th>
+<th style="text-align:right">NI</th>
+<th style="text-align:right">CFO</th>
+<th style="text-align:right">Capex</th>
+<th style="text-align:right">FCF</th>
+<th style="text-align:right">SBC</th>
+<th style="text-align:right">Nights</th>
+<th style="text-align:right">GBV</th>
+<th style="text-align:right">Implied take rate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2016*</td>
+<td style="text-align:right">1.656</td>
+<td style="text-align:right">-0.147</td>
+<td style="text-align:right">0.115</td>
+<td style="text-align:right">0.094</td>
+<td style="text-align:right">0.021</td>
+<td style="text-align:right">0.034</td>
+<td style="text-align:right">125.7</td>
+<td style="text-align:right">13.925</td>
+<td style="text-align:right">11.9%</td>
+</tr>
+<tr>
+<td>2017</td>
+<td style="text-align:right">2.562</td>
+<td style="text-align:right">-0.070</td>
+<td style="text-align:right">0.251</td>
+<td style="text-align:right">0.100</td>
+<td style="text-align:right">0.151</td>
+<td style="text-align:right">0.038</td>
+<td style="text-align:right">185.8</td>
+<td style="text-align:right">20.975</td>
+<td style="text-align:right">12.2%</td>
+</tr>
+<tr>
+<td>2018</td>
+<td style="text-align:right">3.652</td>
+<td style="text-align:right">-0.017</td>
+<td style="text-align:right">0.596</td>
+<td style="text-align:right">0.091</td>
+<td style="text-align:right">0.505</td>
+<td style="text-align:right">0.054</td>
+<td style="text-align:right">250.3</td>
+<td style="text-align:right">29.441</td>
+<td style="text-align:right">12.4%</td>
+</tr>
+<tr>
+<td>2019</td>
+<td style="text-align:right">4.805</td>
+<td style="text-align:right">-0.674</td>
+<td style="text-align:right">0.223</td>
+<td style="text-align:right">0.125</td>
+<td style="text-align:right">0.097</td>
+<td style="text-align:right">0.098</td>
+<td style="text-align:right">326.9</td>
+<td style="text-align:right">37.963</td>
+<td style="text-align:right">12.7%</td>
+</tr>
+<tr>
+<td>2020</td>
+<td style="text-align:right">3.378</td>
+<td style="text-align:right">-4.585</td>
+<td style="text-align:right">-0.740</td>
+<td style="text-align:right">0.037</td>
+<td style="text-align:right">-0.777</td>
+<td style="text-align:right">3.003</td>
+<td style="text-align:right">193.2</td>
+<td style="text-align:right">23.897</td>
+<td style="text-align:right">14.1%</td>
+</tr>
+<tr>
+<td>2021</td>
+<td style="text-align:right">5.992</td>
+<td style="text-align:right">-0.352</td>
+<td style="text-align:right">2.313</td>
+<td style="text-align:right">0.025</td>
+<td style="text-align:right">2.288</td>
+<td style="text-align:right">0.899</td>
+<td style="text-align:right">300.6</td>
+<td style="text-align:right">46.877</td>
+<td style="text-align:right">12.8%</td>
+</tr>
+<tr>
+<td>2022</td>
+<td style="text-align:right">8.399</td>
+<td style="text-align:right">1.893</td>
+<td style="text-align:right">3.430</td>
+<td style="text-align:right">0.025</td>
+<td style="text-align:right">3.405</td>
+<td style="text-align:right">0.930</td>
+<td style="text-align:right">393.7</td>
+<td style="text-align:right">63.212</td>
+<td style="text-align:right">13.3%</td>
+</tr>
+<tr>
+<td>2023</td>
+<td style="text-align:right">9.917</td>
+<td style="text-align:right">4.792**</td>
+<td style="text-align:right">3.884</td>
+<td style="text-align:right">0.047</td>
+<td style="text-align:right">3.837</td>
+<td style="text-align:right">1.120</td>
+<td style="text-align:right">448.2</td>
+<td style="text-align:right">73.252</td>
+<td style="text-align:right">13.5%</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align:right">11.102</td>
+<td style="text-align:right">2.648</td>
+<td style="text-align:right">4.518</td>
+<td style="text-align:right">0.034</td>
+<td style="text-align:right">4.484</td>
+<td style="text-align:right">1.407</td>
+<td style="text-align:right">492.0</td>
+<td style="text-align:right">81.784</td>
+<td style="text-align:right">13.6%</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align:right">12.241</td>
+<td style="text-align:right">2.511</td>
+<td style="text-align:right">4.646</td>
+<td style="text-align:right">0.033</td>
+<td style="text-align:right">4.613</td>
+<td style="text-align:right">1.592</td>
+<td style="text-align:right">533.0</td>
+<td style="text-align:right">91.273</td>
+<td style="text-align:right">13.4%</td>
+</tr>
+</tbody>
+</table></div>
+<p>* 2016 不是独立 10-K，只是 S-1 公开历史数据；不用于精确十年趋势阈值。</p>
+<p>** 2023 年净利润包含约 28.75 亿美元递延税资产估值准备释放，不代表同等经营利润。</p>
+<h3 id="section-60">2026 季度表</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>期间</th>
+<th style="text-align:right">Revenue</th>
+<th style="text-align:right">NI</th>
+<th style="text-align:right">CFO</th>
+<th style="text-align:right">FCF</th>
+<th style="text-align:right">SBC</th>
+<th style="text-align:right">Nights</th>
+<th style="text-align:right">GBV</th>
+<th style="text-align:right">Implied take rate</th>
+<th style="text-align:right">期末 fully diluted shares</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Q1</td>
+<td style="text-align:right">2.678</td>
+<td style="text-align:right">0.160</td>
+<td style="text-align:right">1.708</td>
+<td style="text-align:right">1.704</td>
+<td style="text-align:right">0.410</td>
+<td style="text-align:right">156.2</td>
+<td style="text-align:right">29.2</td>
+<td style="text-align:right">9.2%</td>
+<td style="text-align:right">641M</td>
+</tr>
+<tr>
+<td>Q2</td>
+<td style="text-align:right">3.608</td>
+<td style="text-align:right">0.816</td>
+<td style="text-align:right">1.270</td>
+<td style="text-align:right">1.253</td>
+<td style="text-align:right">0.487</td>
+<td style="text-align:right">148.3</td>
+<td style="text-align:right">27.2</td>
+<td style="text-align:right">13.2%</td>
+<td style="text-align:right">634M</td>
+</tr>
+<tr>
+<td>Q3</td>
+<td style="text-align:right">4.869</td>
+<td style="text-align:right">1.890</td>
+<td style="text-align:right">1.508</td>
+<td style="text-align:right">1.426</td>
+<td style="text-align:right">0.462</td>
+<td style="text-align:right">155.0</td>
+<td style="text-align:right">27.7</td>
+<td style="text-align:right">17.6%</td>
+<td style="text-align:right">628M</td>
+</tr>
+<tr>
+<td>9M</td>
+<td style="text-align:right">11.155</td>
+<td style="text-align:right">2.866</td>
+<td style="text-align:right">4.486</td>
+<td style="text-align:right">4.383</td>
+<td style="text-align:right">1.359</td>
+<td style="text-align:right">459.5</td>
+<td style="text-align:right">84.1</td>
+<td style="text-align:right">13.3%</td>
+<td style="text-align:right">628M</td>
+</tr>
+</tbody>
+</table></div>
+<p>Q1 与 Q3 take rate 的极端差异主要来自预订与收入确认季节性，RNPL 又把部分 GBV 提前；不能把任何单季比例视为结构性抽成率变化。</p>
+<h3 id="section-61">§Q1 盈利分析</h3>
+<p>2016–2025 年收入复合增长约 25%，但疫情造成断点。2022 年首次实现稳定 GAAP 盈利；2023 年净利被税收收益抬高，2024–2025 年约 23%和 21%的净利率更接近可持续区间。2026 年前三季度营业利润率 25.7%，同比提高约 1.6 个百分点。</p>
+<h3 id="section-62">§Q2 盈利能力</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>年度</th>
+<th style="text-align:right">毛利率</th>
+<th style="text-align:right">营业利润率</th>
+<th style="text-align:right">净利率</th>
+<th style="text-align:right">FCF margin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2016</td>
+<td style="text-align:right">75.1%</td>
+<td style="text-align:right">-8.0%</td>
+<td style="text-align:right">-8.9%</td>
+<td style="text-align:right">1.3%</td>
+</tr>
+<tr>
+<td>2017</td>
+<td style="text-align:right">74.7%</td>
+<td style="text-align:right">-3.2%</td>
+<td style="text-align:right">-2.7%</td>
+<td style="text-align:right">5.9%</td>
+</tr>
+<tr>
+<td>2018</td>
+<td style="text-align:right">76.3%</td>
+<td style="text-align:right">0.5%</td>
+<td style="text-align:right">-0.5%</td>
+<td style="text-align:right">13.8%</td>
+</tr>
+<tr>
+<td>2019</td>
+<td style="text-align:right">75.1%</td>
+<td style="text-align:right">-10.4%</td>
+<td style="text-align:right">-14.0%</td>
+<td style="text-align:right">2.0%</td>
+</tr>
+<tr>
+<td>2020</td>
+<td style="text-align:right">74.1%</td>
+<td style="text-align:right">-106.3%</td>
+<td style="text-align:right">-135.7%</td>
+<td style="text-align:right">-23.0%</td>
+</tr>
+<tr>
+<td>2021</td>
+<td style="text-align:right">80.7%</td>
+<td style="text-align:right">7.2%</td>
+<td style="text-align:right">-5.9%</td>
+<td style="text-align:right">38.2%</td>
+</tr>
+<tr>
+<td>2022</td>
+<td style="text-align:right">82.2%</td>
+<td style="text-align:right">21.5%</td>
+<td style="text-align:right">22.5%</td>
+<td style="text-align:right">40.5%</td>
+</tr>
+<tr>
+<td>2023</td>
+<td style="text-align:right">82.8%</td>
+<td style="text-align:right">15.3%</td>
+<td style="text-align:right">48.3%*</td>
+<td style="text-align:right">38.7%</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align:right">83.1%</td>
+<td style="text-align:right">23.0%</td>
+<td style="text-align:right">23.9%</td>
+<td style="text-align:right">40.4%</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align:right">83.0%</td>
+<td style="text-align:right">20.8%</td>
+<td style="text-align:right">20.5%</td>
+<td style="text-align:right">37.7%</td>
+</tr>
+</tbody>
+</table></div>
+<p>* 含重大递延税收益。毛利率上升说明平台规模效应真实；经营利润率仍受营销、研发、客服和 SBC 影响。</p>
+<h3 id="section-63">§Q3 盈利质量</h3>
+<p>最近三年 CFO／净利润约 131%，FCF／CFO 约 99%。2025 年 SBC／收入为 13.0%，2026 年前三季度为 12.2%；这部分虽不耗当期现金，却会稀释股东，不能从经营成本中忽略。2024–2026 的回购使 fully diluted shares 下降，说明现金回购已超过稀释。</p>
+<h3 id="section-64">§Q4 成长能力</h3>
+<p>2016–2025 年 Nights、GBV、Revenue 复合增速分别约 17%、23%和 25%。增长由交易量和 ADR／结构共同推动。2026Q3 的 16%间夜增长明显高于 2025 全年 8%，但是否成为新中枢需要至少四个季度验证。</p>
+<h3 id="section-65">§Q5 资产增速</h3>
+<p>2020–2025 年总资产从 104.9 亿增至 222.1 亿美元，主要增加来自现金、投资、客户资金和递延税资产，而非固定资产。资本开支长期低于收入 1%，符合轻资产平台特征。2026 年前三季度 1.03 亿美元 capex 包含纽约物业购买，不能直接视为维持性投入跃升。</p>
+<h3 id="section-66">§Q6 运营能力</h3>
+<p>平台不适合用存货周转评价。更有意义的是 Nights、GBV、take rate、营销费用率和客服成本。2026 年前三季度 sales and marketing 为 23.88 亿美元，同比增长约 26%，快于收入 18%；AI 降低客服成本尚未抵消全部增长投入。</p>
+<h3 id="section-67">§Q7 偿债能力</h3>
+<p>2026Q3 cash、short-term investments 和 restricted cash 合计 126.49 亿美元，长期债务约 23.71 亿美元；净现金约 102.8 亿美元。2026 年发行 25 亿美元高级票据并偿还 20 亿美元零息可转债，现金利息增加，但偿债能力充足。</p>
+<h3 id="section-68">§Q8 现金流分析</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align:right">2023</th>
+<th style="text-align:right">2024</th>
+<th style="text-align:right">2025</th>
+<th style="text-align:right">2026 9M／TTM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CFO</td>
+<td style="text-align:right">3.884</td>
+<td style="text-align:right">4.518</td>
+<td style="text-align:right">4.646</td>
+<td style="text-align:right">4.486／5.012</td>
+</tr>
+<tr>
+<td>FCF</td>
+<td style="text-align:right">3.837</td>
+<td style="text-align:right">4.484</td>
+<td style="text-align:right">4.613</td>
+<td style="text-align:right">4.383／4.904</td>
+</tr>
+<tr>
+<td>Capex</td>
+<td style="text-align:right">0.047</td>
+<td style="text-align:right">0.034</td>
+<td style="text-align:right">0.033</td>
+<td style="text-align:right">0.103／0.108</td>
+</tr>
+</tbody>
+</table></div>
+<p>现金生成强，但服务费预收、入住确认和 RNPL 造成时点波动。客户资金与应付客户余额对称，不进入 FCF，利息收入除外。</p>
+<h3 id="section-69">§Q9 资产负债表结构分析</h3>
+<p>2026Q3 总资产 243.69 亿美元，其中公司现金及短期投资 125.90 亿、代客户持有资金 74.20 亿。总负债 150.57 亿，其中应付客户资金同为 74.20 亿，另有长期债务 23.71 亿；股东权益 93.12 亿。分析净现金时必须剔除客户资金，不得把全部现金余额视为自由资本。</p>
+<h3 id="section-70">§Q10 简化利润表分析</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>2026 9M</th>
+<th style="text-align:right">金额</th>
+<th style="text-align:right">占收入</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Revenue</td>
+<td style="text-align:right">11.155</td>
+<td style="text-align:right">100.0%</td>
+</tr>
+<tr>
+<td>Cost of revenue</td>
+<td style="text-align:right">1.865</td>
+<td style="text-align:right">16.7%</td>
+</tr>
+<tr>
+<td>Operations and support</td>
+<td style="text-align:right">1.080</td>
+<td style="text-align:right">9.7%</td>
+</tr>
+<tr>
+<td>Product development</td>
+<td style="text-align:right">1.974</td>
+<td style="text-align:right">17.7%</td>
+</tr>
+<tr>
+<td>Sales and marketing</td>
+<td style="text-align:right">2.388</td>
+<td style="text-align:right">21.4%</td>
+</tr>
+<tr>
+<td>General and administrative</td>
+<td style="text-align:right">0.983</td>
+<td style="text-align:right">8.8%</td>
+</tr>
+<tr>
+<td>Operating income</td>
+<td style="text-align:right">2.865</td>
+<td style="text-align:right">25.7%</td>
+</tr>
+<tr>
+<td>Net income</td>
+<td style="text-align:right">2.866</td>
+<td style="text-align:right">25.7%</td>
+</tr>
+</tbody>
+</table></div>
+<p>成本结构显示最大可控投入是营销与产品开发。AI 客服首先改善 operations and support，但长期利润率能否提高还取决于营销效率和新业务投入。</p>
+<h3 id="section-71">§Q11 上下游分析</h3>
+<p>上游房东高度分散，降低集中风险；优质城市房源可以多平台上架，仍有议价能力。下游旅客切换成本低，平台通过独特供给、评价、支付、品牌和 App 留存降低比价流失。35% 的 hotel-first 客户随后预订 home 是交叉销售线索，不等同于因果增量。</p>
+<h3 id="section-72">§Q12 定量分析总结</h3>
+<ul>
+<li>十年增长强，但 2020 疫情和 2021–2022 恢复期不能线性外推。</li>
+<li>2022 年后 GAAP 盈利、FCF 和每股稀释同时改善，经营质量优于旧阶段。</li>
+<li>2023 年税收收益、季度 take rate 和客户资金必须调整后解读。</li>
+<li>FCF 很强且 capex 极低，但 SBC 约占收入 12%–13%，是真实股东成本。</li>
+<li>2026Q3 的加速跨越需求、收入、利润、App、新客和国际市场，质量高于单点促销。</li>
+</ul>
+<h2 id="section-73">Part 3 — 未来</h2>
+<h3 id="section-74">§3.1 未来市场可能的变化</h3>
+<p>旅行发现可能从搜索引擎和 App 列表转向 AI 代理；酒店与短租边界继续融合；城市监管会要求更多注册、税收与数据共享。平台价值将更多取决于独特可交易供给、可信支付和能否完成复杂行程，而不只是搜索排序。</p>
+<h3 id="section-75">§3.2 未来公司可能的变化</h3>
+<p>Airbnb 可能从住宿 marketplace 变为旅行需求入口，Hotels 负责补供给，Services／Experiences 提高频次，AI agent 负责规划与跨售。若这些业务不能建立独立经济性，它们也可能成为持续费用池。</p>
+<h3 id="section-76">§3.3 未来净利润增长来源</h3>
+<p>利润增长主要来自核心间夜、ADR／结构、国际渗透、客服自动化和回购减少股数。新业务在基准情景不贡献显著利润；营销费用率、SBC 和监管成本是主要抵消项。</p>
+<h3 id="section-77">§3.4 ROE 提高的空间和来源</h3>
+<p>ROE 可由经营利润率提高、回购降低权益基数和更高资产效率推动。回购本身不能替代业务回报，且高价回购可能损害价值；因此更关注每股 FCF 与 fully diluted share count。</p>
+<h3 id="section-78">§3.5 其他环境变化</h3>
+<p>汇率、地缘冲突、机票价格、利率和消费者可支配收入都会影响跨境旅行。Airbnb 的地域分散提供缓冲，但全球宏观冲击会同时影响多区域。</p>
+<h3 id="section-79">§3.6 如果我是董事长</h3>
+<p>优先披露 Hotels、Services 和 Experiences 的 GBV、收入、贡献利润与留存；给 AI Lab 交易提供独立估值、公允性与 IP 边界；把营销效率与 App 留存纳入季度 KPI；回购按内在价值而非固定金额执行。</p>
+<h2 id="section-80">Part 4 — 买入阶段检查清单</h2>
+<h3 id="section-81">§4.1 市场估值分析</h3>
+<p>观察价约 179.16 美元，对应市值约 1,053 亿美元、EV 约 951 亿美元、TTM P/E 约 32.8 倍、EV／收入约 6.8 倍、FCF 收益率约 4.7%。Reuters／LSEG 的 12 个月远期 P/E 为 31.86 倍，高于主要 OTA。当前价格要求核心收入维持双位数增长并继续扩大利润，而不是只维持现状。</p>
+<h3 id="section-82">§4.2 当前公司估值情况</h3>
+<p>Airbnb 属于平台互联网龙头，合理锚不超过 25 倍可持续经营净利。TTM 净利润约 32.1 亿美元，其中季度税率和季节性仍有波动；按 25 倍只对应约 802 亿美元，低于当前市值。市场正在为增长久期和新业务选择权支付溢价。</p>
+<h3 id="section-83">§4.3 三年后净利润及估值</h3>
+<p>基准从 2026 年收入约 144 亿美元出发，仅把核心住宿、国际扩张和已观察到的效率纳入；新业务不单独加值。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>2029 情景</th>
+<th style="text-align:right">收入假设</th>
+<th style="text-align:right">净利率</th>
+<th style="text-align:right">净利润</th>
+<th style="text-align:right">25x 合理市值</th>
+<th style="text-align:right">50% 安全边际买点</th>
+<th style="text-align:right">对应 fully diluted 每股买点*</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>悲观</td>
+<td style="text-align:right">$18.0B</td>
+<td style="text-align:right">22%</td>
+<td style="text-align:right">$4.0B</td>
+<td style="text-align:right">$100B</td>
+<td style="text-align:right">$50B</td>
+<td style="text-align:right">约 $80</td>
+</tr>
+<tr>
+<td>中性</td>
+<td style="text-align:right">$20.5B</td>
+<td style="text-align:right">25%</td>
+<td style="text-align:right">$5.1B</td>
+<td style="text-align:right">$128B</td>
+<td style="text-align:right">$64B</td>
+<td style="text-align:right">约 $102</td>
+</tr>
+<tr>
+<td>乐观</td>
+<td style="text-align:right">$22.5B</td>
+<td style="text-align:right">28%</td>
+<td style="text-align:right">$6.3B</td>
+<td style="text-align:right">$158B</td>
+<td style="text-align:right">$79B</td>
+<td style="text-align:right">约 $126</td>
+</tr>
+</tbody>
+</table></div>
+<p>* 使用 2026Q3 fully diluted shares 6.28 亿，未预设未来回购继续减少股数。观察价 179.16 美元高于三档 50% 安全边际买点；中性合理价值约 204 美元／股，意味着潜在上行不足以补偿执行和治理误差。</p>
+<h3 id="section-84">§4.4 公司基本面再分析</h3>
+<p>好生意、核心增长改善和强 FCF 均成立；新业务与治理仍需折价。结论不是“公司不好”，而是当前价格已经要求管理层继续兑现。</p>
+<h3 id="section-85">§4.5 负面清单 — 排雷风险</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th style="text-align:right">#</th>
+<th>检查项</th>
+<th>状态</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">1</td>
+<td>审计意见异常</td>
+<td>否</td>
+<td>2025 10-K 为审计基准，未见保留意见</td>
+</tr>
+<tr>
+<td style="text-align:right">2</td>
+<td>CFO 长期低于净利</td>
+<td>否</td>
+<td>最近三年累计 CFO／NI 约 131%</td>
+</tr>
+<tr>
+<td style="text-align:right">3</td>
+<td>应收异常</td>
+<td>否</td>
+<td>业务以预订收款为主；客户资金单独列示</td>
+</tr>
+<tr>
+<td style="text-align:right">4</td>
+<td>存货异常</td>
+<td>N/A</td>
+<td>平台无重大存货</td>
+</tr>
+<tr>
+<td style="text-align:right">5</td>
+<td>毛利率异常下降</td>
+<td>否</td>
+<td>2024–2025 约 83%</td>
+</tr>
+<tr>
+<td style="text-align:right">6</td>
+<td>净利一次性抬高</td>
+<td>是</td>
+<td>2023 年约 29 亿美元递延税收益</td>
+</tr>
+<tr>
+<td style="text-align:right">7</td>
+<td>非 GAAP 调整过大</td>
+<td>预警</td>
+<td>Adjusted EBITDA 排除高额 SBC</td>
+</tr>
+<tr>
+<td style="text-align:right">8</td>
+<td>SBC 过高</td>
+<td>预警</td>
+<td>2025 占收入 13.0%</td>
+</tr>
+<tr>
+<td style="text-align:right">9</td>
+<td>资本开支异常</td>
+<td>否</td>
+<td>长期很低；2026 纽约物业需单独观察</td>
+</tr>
+<tr>
+<td style="text-align:right">10</td>
+<td>商誉／并购风险</td>
+<td>低</td>
+<td>商誉与无形资产相对资产较小</td>
+</tr>
+<tr>
+<td style="text-align:right">11</td>
+<td>有息负债过高</td>
+<td>否</td>
+<td>净现金约 103 亿美元</td>
+</tr>
+<tr>
+<td style="text-align:right">12</td>
+<td>短债压力</td>
+<td>否</td>
+<td>2026 已再融资 2026 到期可转债</td>
+</tr>
+<tr>
+<td style="text-align:right">13</td>
+<td>利息覆盖不足</td>
+<td>否</td>
+<td>营业利润远高于利息</td>
+</tr>
+<tr>
+<td style="text-align:right">14</td>
+<td>客户资金误用</td>
+<td>待跟踪</td>
+<td>余额大但资产负债对称，须持续核对</td>
+</tr>
+<tr>
+<td style="text-align:right">15</td>
+<td>税务风险</td>
+<td>重大预警</td>
+<td>IRS 就 2013 年 IP 估值主张 13 亿美元税款及罚息；现有准备差额超过 10 亿美元，案件在税务法院程序中</td>
+</tr>
+<tr>
+<td style="text-align:right">16</td>
+<td>汇率风险</td>
+<td>预警</td>
+<td>reported 增长含 FX 影响</td>
+</tr>
+<tr>
+<td style="text-align:right">17</td>
+<td>收入确认风险</td>
+<td>预警</td>
+<td>预订、入住、RNPL 时点不同</td>
+</tr>
+<tr>
+<td style="text-align:right">18</td>
+<td>关联方资金占用</td>
+<td>未发现</td>
+<td>无已证实占用</td>
+</tr>
+<tr>
+<td style="text-align:right">19</td>
+<td>关联交易</td>
+<td>重大预警</td>
+<td>AI Lab IP 交易需持续核验公允性</td>
+</tr>
+<tr>
+<td style="text-align:right">20</td>
+<td>大股东侵占</td>
+<td>未证实</td>
+<td>控制权集中，但无已证实侵占证据</td>
+</tr>
+<tr>
+<td style="text-align:right">21</td>
+<td>双层股权</td>
+<td>是</td>
+<td>创始人集团 80.6% 投票权</td>
+</tr>
+<tr>
+<td style="text-align:right">22</td>
+<td>管理层大额减持</td>
+<td>预警</td>
+<td>Chesky 10b5-1 计划最多 315 万股</td>
+</tr>
+<tr>
+<td style="text-align:right">23</td>
+<td>回购掩盖稀释</td>
+<td>改善</td>
+<td>fully diluted shares 两年下降</td>
+</tr>
+<tr>
+<td style="text-align:right">24</td>
+<td>高价回购</td>
+<td>待跟踪</td>
+<td>新授权大，执行价格决定价值</td>
+</tr>
+<tr>
+<td style="text-align:right">25</td>
+<td>监管处罚／限制</td>
+<td>结构性风险</td>
+<td>多城市短租规则可缩减供给</td>
+</tr>
+<tr>
+<td style="text-align:right">26</td>
+<td>数据与安全事故</td>
+<td>结构性风险</td>
+<td>信任平台的尾部损失较大</td>
+</tr>
+<tr>
+<td style="text-align:right">27</td>
+<td>市场份额证据不足</td>
+<td>是</td>
+<td>无同口径独立全球份额序列</td>
+</tr>
+<tr>
+<td style="text-align:right">28</td>
+<td>新业务烧钱</td>
+<td>待验证</td>
+<td>未披露独立 economics</td>
+</tr>
+<tr>
+<td style="text-align:right">29</td>
+<td>估值过高</td>
+<td>是</td>
+<td>P/E 高于 25x 保守锚与 OTA 同业</td>
+</tr>
+</tbody>
+</table></div>
+<p>三张报表可基本还原：2026 年前三季度净利润 28.66 亿美元，经 SBC、递延税和营运项目调整后 CFO 44.86 亿；扣除 1.03 亿 capex 得 FCF 43.83 亿。未发现无法解释的重大缺口。</p>
+<h3 id="section-86">§4.6 基准日价格与仓位</h3>
+<p>未提供个人组合、成本与风险承受能力，不给个性化仓位。公司层面的动作姿态是：当前价格更接近“持有并验证”而非“按 50% 安全边际新建仓”。</p>
+<h3 id="section-87">§4.7 买入后加仓／持有预案</h3>
+<p>只有当价格进入重新计算后的安全边际区间，且核心间夜、营销效率、fully diluted shares 和 AI Lab 治理均未恶化，才考虑分批增加。股价下跌本身不是加仓理由。</p>
+<h3 id="section-88">§4.8 买入前最终检查</h3>
+<p>三项前提判断：利润为真＝真；利润可持续＝中高但需监管和竞争验证；维持利润不需大投入＝真。投资资格通过，价格纪律未通过。</p>
+<h3 id="section-89">§4.9 心理偏误核查</h3>
+<p>需防止把财报后上涨当成业务价值证明，也要防止因喜欢产品而忽略双层股权、关联交易和高估值。新业务叙事不能替代单位经济性。</p>
+<h2 id="section-90">Part 5 — 持有阶段检查清单</h2>
+<h3 id="section-91">§5.1 组合健康检查</h3>
+<p>没有个人组合输入，不判断集中度。Airbnb 属于高估值平台，组合中应与其他旅行、互联网和长久期资产合并衡量风险。</p>
+<h3 id="section-92">§5.2 持续关注经营状况</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>跟踪项</th>
+<th>最新值</th>
+<th>改善信号</th>
+<th>恶化信号</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>核心需求</td>
+<td>Q3 Nights +16%</td>
+<td>连续四季双位数附近</td>
+<td>回落至中个位数</td>
+</tr>
+<tr>
+<td>新客／App</td>
+<td>+13%；App 占 66%</td>
+<td>留存与费用率同步改善</td>
+<td>仅靠营销拉新</td>
+</tr>
+<tr>
+<td>国际扩张</td>
+<td>印度 &gt;60%、日本 low-20s</td>
+<td>绝对规模与复购披露</td>
+<td>高增速但贡献小</td>
+</tr>
+<tr>
+<td>营销效率</td>
+<td>9M S&amp;M +26%</td>
+<td>收入增速超过费用</td>
+<td>费用持续快于收入</td>
+</tr>
+<tr>
+<td>AI 客服</td>
+<td>40% 无人工；成本／预订 -17%</td>
+<td>满意度不降、成本继续降</td>
+<td>转人工或投诉上升</td>
+</tr>
+<tr>
+<td>新业务</td>
+<td>酒店 60+目的地</td>
+<td>披露收入与贡献利润</td>
+<td>持续投入无 economics</td>
+</tr>
+<tr>
+<td>稀释</td>
+<td>fully diluted 628M</td>
+<td>继续下降且回购合理</td>
+<td>SBC／收入回升</td>
+</tr>
+<tr>
+<td>治理</td>
+<td>AI Lab 已获特别委员会批准</td>
+<td>披露独立估值与 IP 边界</td>
+<td>更多资产转移或角色冲突</td>
+</tr>
+<tr>
+<td>税务争议</td>
+<td>IRS 主张 $1.3B 加罚息</td>
+<td>和解或法院结果低于准备</td>
+<td>现金支出显著超过现有准备</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="section-93">§5.3 是否触发卖出标准</h3>
+<p>若核心增长和利润率同时下修、护城河被监管或新入口实质削弱、关联交易出现不公允证据，或估值超过可持续净利 50 倍，应重审并考虑退出。单纯股价波动不触发。</p>
+<h3 id="section-94">§5.4 卖出动作心理偏误核查</h3>
+<p>避免因财报后回吐而恐慌，也避免用“长期平台”叙事忽略事实翻案。卖出应由价值、治理或经营前提改变触发。</p>
+<h3 id="section-95">§5.5 是否触发新的买入标准</h3>
+<p>截至观察日未触发。中性三年合理价值约 204 美元／股，但 50% 安全边际买点约 102 美元／股；下一次重估需使用最新净利、fully diluted shares 和治理事实重算。</p>
+<h2 id="section-96">独立分析结论</h2>
+<p>Airbnb 在 2026Q3 证明了三件市场此前不完全相信的事：核心住宿仍能重新加速，扩张市场与 App 能带来更长增长久期，AI 和产品重构能在投入新业务时保持利润与现金流。收入超共识、指引上调、区域广泛加速和大额回购授权共同构成了 supported possible re-rating factors。</p>
+<p>公司的价值改善是真实的，估值便宜则不成立。约 33 倍 TTM P/E、4.7% FCF 收益率和高于 OTA 的远期倍数已包含继续兑现的要求。更合理的投资结论是“好公司，当前价格缺少足够安全边际”，而不是因财报后上涨追高，也不是因新业务尚小就否定其选择权。</p>
+<h2 id="section-97">用户既有分析交叉验证</h2>
+<p>交叉验证对象为用户提供的 Google Doc《Airbnb价值分析：来自投资者的视角》。它用于检查遗漏和观点偏差，不替代 SEC、公司披露或竞品一手资料。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>既有分析主张</th>
+<th>状态</th>
+<th>本次结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Airbnb 是轻资产、高毛利、强现金流的平台</td>
+<td>confirmed</td>
+<td>2023–2025 累计 CFO 高于净利润，capex 极低；需同时扣除 SBC 的股东成本</td>
+</tr>
+<tr>
+<td>核心矛盾是资产质量高、增长换挡、新业务待验证</td>
+<td>confirmed</td>
+<td>仍是最有解释力的框架；2026Q3 提供了增长再加速的证据，但新业务 economics 仍未披露</td>
+</tr>
+<tr>
+<td>Airbnb 是全球短租“绝对领导者”，2019–2024 份额由 28%升至 44%</td>
+<td>unresolved</td>
+<td>未找到同口径、逐年、可复核的全球份额序列；Booking 已有约 420 万处 alternative accommodations</td>
+</tr>
+<tr>
+<td>平台有 800 万+房源，Homes 收入占比 &gt;95%</td>
+<td>unresolved</td>
+<td>公司披露超过 500 万房东和超过 25 亿旅客抵达，但未在本次一手资料中给出可复核的 2025 活跃房源总数或 Homes 收入占比</td>
+</tr>
+<tr>
+<td>增长已降至低双位数</td>
+<td>updated</td>
+<td>2025 收入 +10%，但 2026Q3 收入 +19%、Nights and Seats +16%，全年收入指引升至 high teens</td>
+</tr>
+<tr>
+<td>Booking 仍主要是酒店平台，短租只是产品延伸</td>
+<td>contradicted</td>
+<td>Booking 官方披露约 420 万处 alternative accommodations、3,300 万+ listings，非酒店供给已具规模</td>
+</tr>
+<tr>
+<td>资产负债表“零负债、无应收、无流动性风险”</td>
+<td>contradicted</td>
+<td>净现金和偿债能力很强，但有约 23.7 亿美元长期债务、客户资金相关应收／持有款，并存在 13 亿美元 IRS 税务主张</td>
+</tr>
+<tr>
+<td>造假风险可以忽略、无需分析</td>
+<td>contradicted</td>
+<td>现有证据不支持造假结论，但收入确认、客户资金、SBC、税项和关联交易仍必须持续排雷</td>
+</tr>
+<tr>
+<td>2026–2027 是证明第二增长曲线的关键窗口</td>
+<td>confirmed</td>
+<td>Q3 已出现酒店、服务、AI 客服与跨售的早期证据；收入、贡献利润、CAC 和复购仍是下一阶段验证点</td>
+</tr>
+<tr>
+<td>“短期在宏观悲观时布局、长期信仰创始人”</td>
+<td>out of scope</td>
+<td>本 profile 只按基本面、治理和安全边际给公司层面姿态，不用宏观情绪择时，也不把信任创始人替代治理审查</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>交叉验证结论:</strong> 旧文档的商业模式框架和三个核心矛盾仍有用；数字层面应以 2025 年报和 2026Q1–Q3 更新。最大修正是：竞争格局没有“绝对领导者”那么单向，资产负债表也不是“零风险”，而 2026Q3 的广泛加速使“成熟低增长平台”的旧标签需要上调。</p>
+<h2 id="section-98">证据索引</h2>
+<h3 id="section-99">SEC 与公司一手资料</h3>
+<h3 id="section-100">市场与独立证据</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>来源</th>
+<th>用途</th>
+<th>证据等级</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td><a href="https://www.reuters.com/business/airbnb-lifts-annual-revenue-growth-forecast-resilient-global-travel-demand-2026-11-05/">Reuters 2026-11-05</a></td>
+<td>收入共识、盘后反应、AI Lab 与指引</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>M2</td>
+<td><a href="https://www.reuters.com/business/airbnb-rises-upbeat-outlook-bucking-broader-industry-caution-2026-11-06/">Reuters 2026-11-06</a></td>
+<td>次日反应、分析师观点、同业远期 P/E</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>M3</td>
+<td><a href="https://www.cnbc.com/quotes/ABNB">CNBC ABNB</a></td>
+<td>11 月价格和 52 周高点</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>M4</td>
+<td><a href="https://stockanalysis.com/stocks/abnb/statistics/">StockAnalysis</a></td>
+<td>观察日市值与 EV 交叉验证</td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>M5</td>
+<td><a href="https://www.bookingholdings.com/about/factsheet/">Booking Holdings 2025 Factsheet</a></td>
+<td>竞品间夜、gross travel bookings 与 alternative accommodations 规模</td>
+<td>High（竞品一手披露）</td>
+</tr>
+<tr>
+<td>M6</td>
+<td><a href="https://www.linkedin.com/posts/airbnb-founder-chesky-is-self-funding-his-share-7524568819395137537-le_z/">The Information 关于个人出资的报道</a></td>
+<td>Chesky 个人出资现状与后续意向</td>
+<td>Medium（援引知情人士，非 SEC 披露）</td>
+</tr>
+<tr>
+<td>D1</td>
+<td><a href="https://docs.google.com/document/d/1d0YUkGDhWzWIGlQ9i80flXQCtC2gjbNM_lvctGxW3bY/edit">用户既有 Google Doc</a></td>
+<td>最终交叉验证；不作为事实主证据</td>
+<td>Low／cross-validation only</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-101">研究边界</h2>
+<ul>
+<li>High：SEC filing、公司同周期 8-K exhibit 或透明复算。</li>
+<li>Medium：可靠市场数据、公司事实上的经营解释、由 High 输入推导的价值传导。</li>
+<li>Low：陈旧 TAM、缺少分母的份额或新业务选择权估值。</li>
+<li>Manual review：AI Lab 交易公允性、完整历史监管处罚核查和不同市场数据商的细微价格差异。</li>
+<li>旧 Google Doc 的结论按 confirmed / updated / contradicted / unresolved / out of scope 标注；未被一手资料支持的数字不进入主结论。</li>
+<li>本文不把股价同步上涨写成业务因果，不把回购授权写成已执行，也不把新业务采用写成已实现利润。</li>
+</ul>
+</main>
+  </div>
+</body>
+</html>

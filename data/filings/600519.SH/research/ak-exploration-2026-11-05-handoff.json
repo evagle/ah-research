@@ -1,0 +1,742 @@
+{
+  "requests": [
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611041831416424",
+      "claim_type": "attributed-broker-research",
+      "subject": "贵州茅台",
+      "metric": "国信证券三季报后盈利预测及修订",
+      "geographies": [
+        "CN"
+      ],
+      "industries": [
+        "baijiu"
+      ],
+      "population": "贵州茅台、渠道及署名研究机构",
+      "product_scope": "贵州茅台酒；明确区分系列酒",
+      "measurement_basis": "observed attributable forecast statement or historical broker price observation; future forecast values are not realized issuer profits",
+      "period_start": "2025-11-05",
+      "period_end": "2026-11-05",
+      "frequency": "event-driven",
+      "continuity_required": false,
+      "required_latest_period": "2025-11-05",
+      "accepted_units": [
+        "qualitative-excerpt"
+      ],
+      "definition_constraints": [
+        "quote must appear in opened original source",
+        "publication date must be on or before AS_OF",
+        "interpretation must not be represented as consumer survey"
+      ],
+      "value_status_allowed": [
+        "observed"
+      ],
+      "minimum_source_authority": "Medium",
+      "minimum_conclusion_evidence": "Medium",
+      "minimum_originality": "Medium",
+      "minimum_independence": "Medium",
+      "independent_cross_check_required": false,
+      "accepted_source_classes": [
+        "original-research"
+      ],
+      "absence_claim": false,
+      "as_of": "2026-11-05"
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611031831375931",
+      "claim_type": "attributed-broker-research",
+      "subject": "贵州茅台",
+      "metric": "开源证券三季报后盈利预测及修订",
+      "geographies": [
+        "CN"
+      ],
+      "industries": [
+        "baijiu"
+      ],
+      "population": "贵州茅台、渠道及署名研究机构",
+      "product_scope": "贵州茅台酒；明确区分系列酒",
+      "measurement_basis": "observed attributable forecast statement or historical broker price observation; future forecast values are not realized issuer profits",
+      "period_start": "2025-11-05",
+      "period_end": "2026-11-05",
+      "frequency": "event-driven",
+      "continuity_required": false,
+      "required_latest_period": "2025-11-05",
+      "accepted_units": [
+        "qualitative-excerpt"
+      ],
+      "definition_constraints": [
+        "quote must appear in opened original source",
+        "publication date must be on or before AS_OF",
+        "interpretation must not be represented as consumer survey"
+      ],
+      "value_status_allowed": [
+        "observed"
+      ],
+      "minimum_source_authority": "Medium",
+      "minimum_conclusion_evidence": "Medium",
+      "minimum_originality": "Medium",
+      "minimum_independence": "Medium",
+      "independent_cross_check_required": false,
+      "accepted_source_classes": [
+        "original-research"
+      ],
+      "absence_claim": false,
+      "as_of": "2026-11-05"
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611021831304660",
+      "claim_type": "attributed-broker-research",
+      "subject": "贵州茅台",
+      "metric": "东吴证券三季报后盈利预测及修订",
+      "geographies": [
+        "CN"
+      ],
+      "industries": [
+        "baijiu"
+      ],
+      "population": "贵州茅台、渠道及署名研究机构",
+      "product_scope": "贵州茅台酒；明确区分系列酒",
+      "measurement_basis": "observed attributable forecast statement or historical broker price observation; future forecast values are not realized issuer profits",
+      "period_start": "2025-11-05",
+      "period_end": "2026-11-05",
+      "frequency": "event-driven",
+      "continuity_required": false,
+      "required_latest_period": "2025-11-05",
+      "accepted_units": [
+        "qualitative-excerpt"
+      ],
+      "definition_constraints": [
+        "quote must appear in opened original source",
+        "publication date must be on or before AS_OF",
+        "interpretation must not be represented as consumer survey"
+      ],
+      "value_status_allowed": [
+        "observed"
+      ],
+      "minimum_source_authority": "Medium",
+      "minimum_conclusion_evidence": "Medium",
+      "minimum_originality": "Medium",
+      "minimum_independence": "Medium",
+      "independent_cross_check_required": false,
+      "accepted_source_classes": [
+        "original-research"
+      ],
+      "absence_claim": false,
+      "as_of": "2026-11-05"
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611011831287508",
+      "claim_type": "attributed-broker-research",
+      "subject": "贵州茅台",
+      "metric": "华鑫证券三季报后盈利预测及修订",
+      "geographies": [
+        "CN"
+      ],
+      "industries": [
+        "baijiu"
+      ],
+      "population": "贵州茅台、渠道及署名研究机构",
+      "product_scope": "贵州茅台酒；明确区分系列酒",
+      "measurement_basis": "observed attributable forecast statement or historical broker price observation; future forecast values are not realized issuer profits",
+      "period_start": "2025-11-05",
+      "period_end": "2026-11-05",
+      "frequency": "event-driven",
+      "continuity_required": false,
+      "required_latest_period": "2025-11-05",
+      "accepted_units": [
+        "qualitative-excerpt"
+      ],
+      "definition_constraints": [
+        "quote must appear in opened original source",
+        "publication date must be on or before AS_OF",
+        "interpretation must not be represented as consumer survey"
+      ],
+      "value_status_allowed": [
+        "observed"
+      ],
+      "minimum_source_authority": "Medium",
+      "minimum_conclusion_evidence": "Medium",
+      "minimum_originality": "Medium",
+      "minimum_independence": "Medium",
+      "independent_cross_check_required": false,
+      "accepted_source_classes": [
+        "original-research"
+      ],
+      "absence_claim": false,
+      "as_of": "2026-11-05"
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611021831307711",
+      "claim_type": "attributed-broker-research",
+      "subject": "贵州茅台",
+      "metric": "群益证券三季报后盈利预测及修订",
+      "geographies": [
+        "CN"
+      ],
+      "industries": [
+        "baijiu"
+      ],
+      "population": "贵州茅台、渠道及署名研究机构",
+      "product_scope": "贵州茅台酒；明确区分系列酒",
+      "measurement_basis": "observed attributable forecast statement or historical broker price observation; future forecast values are not realized issuer profits",
+      "period_start": "2025-11-05",
+      "period_end": "2026-11-05",
+      "frequency": "event-driven",
+      "continuity_required": false,
+      "required_latest_period": "2025-11-05",
+      "accepted_units": [
+        "qualitative-excerpt"
+      ],
+      "definition_constraints": [
+        "quote must appear in opened original source",
+        "publication date must be on or before AS_OF",
+        "interpretation must not be represented as consumer survey"
+      ],
+      "value_status_allowed": [
+        "observed"
+      ],
+      "minimum_source_authority": "Medium",
+      "minimum_conclusion_evidence": "Medium",
+      "minimum_originality": "Medium",
+      "minimum_independence": "Medium",
+      "independent_cross_check_required": false,
+      "accepted_source_classes": [
+        "original-research"
+      ],
+      "absence_claim": false,
+      "as_of": "2026-11-05"
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202603231820696581",
+      "claim_type": "attributed-broker-research",
+      "subject": "贵州茅台",
+      "metric": "国金2026年3月非标价格观察与厂商风险归属分析",
+      "geographies": [
+        "CN"
+      ],
+      "industries": [
+        "baijiu"
+      ],
+      "population": "贵州茅台、渠道及署名研究机构",
+      "product_scope": "贵州茅台酒；明确区分系列酒",
+      "measurement_basis": "observed attributable forecast statement or historical broker price observation; future forecast values are not realized issuer profits",
+      "period_start": "2025-11-05",
+      "period_end": "2026-11-05",
+      "frequency": "event-driven",
+      "continuity_required": false,
+      "required_latest_period": "2025-11-05",
+      "accepted_units": [
+        "qualitative-excerpt"
+      ],
+      "definition_constraints": [
+        "quote must appear in opened original source",
+        "publication date must be on or before AS_OF",
+        "interpretation must not be represented as consumer survey"
+      ],
+      "value_status_allowed": [
+        "observed"
+      ],
+      "minimum_source_authority": "Medium",
+      "minimum_conclusion_evidence": "Medium",
+      "minimum_originality": "Medium",
+      "minimum_independence": "Medium",
+      "independent_cross_check_required": false,
+      "accepted_source_classes": [
+        "original-research"
+      ],
+      "absence_claim": false,
+      "as_of": "2026-11-05"
+    }
+  ],
+  "accepted_candidates": [
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611041831416424",
+      "metric": "国信证券三季报后盈利预测及修订",
+      "frequency": "event-driven",
+      "period_semantics": "event-date",
+      "source": {
+        "immediate_publisher": "东方财富PDF分发",
+        "original_publisher": "国信证券",
+        "publisher_type": "broker-research",
+        "source_class": "original-research",
+        "canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611041831416424_1.pdf"
+      },
+      "document": {
+        "document_id": "AP202611041831416424",
+        "title": "2026Q3收入同比增长3%，以销定产、全面向C持续推进",
+        "published_at": "2026-11-04",
+        "canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611041831416424_1.pdf"
+      },
+      "canonical_unit": "qualitative-excerpt",
+      "scope": {
+        "geographies": [
+          "CN"
+        ],
+        "industries": [
+          "baijiu"
+        ],
+        "product_scope": "贵州茅台酒；明确区分系列酒",
+        "population": "贵州茅台、渠道及署名研究机构",
+        "measurement_basis": "observed attributable forecast statement or historical broker price observation; future forecast values are not realized issuer profits"
+      },
+      "data_vintage": "2026-11-04",
+      "artifact": {
+        "identity": "sha256:f1c0cc4ed1115f3a15611390b9aa1c55ebb64ec6b0dce519df3c0820784dd2b3",
+        "sha256": "f1c0cc4ed1115f3a15611390b9aa1c55ebb64ec6b0dce519df3c0820784dd2b3"
+      },
+      "source_document_identity": {
+        "source_canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611041831416424_1.pdf",
+        "document_canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611041831416424_1.pdf",
+        "document_id": "AP202611041831416424",
+        "artifact_sha256": "f1c0cc4ed1115f3a15611390b9aa1c55ebb64ec6b0dce519df3c0820784dd2b3",
+        "binding_sha256": "3a8af044af5a333d05be2342567895c3ae45446b5e1cb15d893d723c9207bdd7"
+      },
+      "scope_fingerprint": "519ab30e6d8fe64cfae4638a62f6c4b0e6d4838fc000031b9fb8288f198f68a9",
+      "reconciliations": [],
+      "lineage": {
+        "methodology_owner": "国信证券",
+        "underlying_dataset_ids": [],
+        "underlying_report_ids": [
+          "AP202611041831416424:2026-11-04"
+        ],
+        "cited_source_ids": []
+      },
+      "runtime_evidence": {
+        "source_authority": "Medium",
+        "conclusion_evidence": "Medium",
+        "originality": "High",
+        "independence": "Medium",
+        "evidence_level": "Medium"
+      },
+      "lineage_id": "underlying:356608492c3bd0dbb390907913da83c56ed2306e9cea23414090332c7c8ffe48",
+      "values": [
+        {
+          "period": "2026-11-04",
+          "value": "{\"doc\": \"AP202611041831416424\", \"publisher\": \"国信证券\", \"date\": \"2026-11-04\", \"current\": [\"809.18\", \"876.67\", \"926.45\"], \"prior\": [\"823.67\", \"886.28\", \"972.49\"], \"prior_precision\": \"0.01亿元\", \"change\": \"下调三年预测\", \"implied_2026_Q4_CNY_100m\": \"164.5057401805\", \"implied_2026_Q4_yoy_pct\": \"-7.023816582146450821776659490\", \"implied_FY_yoy_pct\": \"-1.703189940246521505816239110\"}",
+          "unit": "qualitative-excerpt",
+          "status": "observed",
+          "definition_scope_fingerprint": "519ab30e6d8fe64cfae4638a62f6c4b0e6d4838fc000031b9fb8288f198f68a9",
+          "event_key": "AP202611041831416424:publication:2026-11-04",
+          "evidence_id": "AP202611041831416424",
+          "canonical_value": {
+            "value": "{\"doc\": \"AP202611041831416424\", \"publisher\": \"国信证券\", \"date\": \"2026-11-04\", \"current\": [\"809.18\", \"876.67\", \"926.45\"], \"prior\": [\"823.67\", \"886.28\", \"972.49\"], \"prior_precision\": \"0.01亿元\", \"change\": \"下调三年预测\", \"implied_2026_Q4_CNY_100m\": \"164.5057401805\", \"implied_2026_Q4_yoy_pct\": \"-7.023816582146450821776659490\", \"implied_FY_yoy_pct\": \"-1.703189940246521505816239110\"}",
+            "unit": "qualitative-excerpt",
+            "definition_scope_fingerprint": "519ab30e6d8fe64cfae4638a62f6c4b0e6d4838fc000031b9fb8288f198f68a9",
+            "reconciliation_id": null
+          }
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611031831375931",
+      "metric": "开源证券三季报后盈利预测及修订",
+      "frequency": "event-driven",
+      "period_semantics": "event-date",
+      "source": {
+        "immediate_publisher": "东方财富PDF分发",
+        "original_publisher": "开源证券",
+        "publisher_type": "broker-research",
+        "source_class": "original-research",
+        "canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611031831375931_1.pdf"
+      },
+      "document": {
+        "document_id": "AP202611031831375931",
+        "title": "公司信息更新报告：营收业绩均超预期，后续增长仍有余力",
+        "published_at": "2026-11-03",
+        "canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611031831375931_1.pdf"
+      },
+      "canonical_unit": "qualitative-excerpt",
+      "scope": {
+        "geographies": [
+          "CN"
+        ],
+        "industries": [
+          "baijiu"
+        ],
+        "product_scope": "贵州茅台酒；明确区分系列酒",
+        "population": "贵州茅台、渠道及署名研究机构",
+        "measurement_basis": "observed attributable forecast statement or historical broker price observation; future forecast values are not realized issuer profits"
+      },
+      "data_vintage": "2026-11-03",
+      "artifact": {
+        "identity": "sha256:9f5adfd233ea9227b3c5c0be67c67ab8b51c3efc0e6e68c62d6c9938c40a5e85",
+        "sha256": "9f5adfd233ea9227b3c5c0be67c67ab8b51c3efc0e6e68c62d6c9938c40a5e85"
+      },
+      "source_document_identity": {
+        "source_canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611031831375931_1.pdf",
+        "document_canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611031831375931_1.pdf",
+        "document_id": "AP202611031831375931",
+        "artifact_sha256": "9f5adfd233ea9227b3c5c0be67c67ab8b51c3efc0e6e68c62d6c9938c40a5e85",
+        "binding_sha256": "7ad126f754cb0df10d7daa420c3274d1ff3dc99aa9922826f1ae82dff0b3a5db"
+      },
+      "scope_fingerprint": "d50750844e0d61d455fb3c68b359455b0b3c07f8e49f41be064ff9ccb983b16e",
+      "reconciliations": [],
+      "lineage": {
+        "methodology_owner": "开源证券",
+        "underlying_dataset_ids": [],
+        "underlying_report_ids": [
+          "AP202611031831375931:2026-11-03"
+        ],
+        "cited_source_ids": []
+      },
+      "runtime_evidence": {
+        "source_authority": "Medium",
+        "conclusion_evidence": "Medium",
+        "originality": "High",
+        "independence": "Medium",
+        "evidence_level": "Medium"
+      },
+      "lineage_id": "underlying:873f99e363b11f3ae39f8b57b5835339978bcd6d8948604bba701d052b7440ae",
+      "values": [
+        {
+          "period": "2026-11-03",
+          "value": "{\"doc\": \"AP202611031831375931\", \"publisher\": \"开源证券\", \"date\": \"2026-11-03\", \"current\": [\"847.72\", \"891.75\", \"939.91\"], \"prior\": [\"851.8\", \"896.7\", \"933.7\"], \"prior_precision\": \"derived from rounded narrative 0.1亿元; no false hundredth precision\", \"change\": \"2026/2027下调约4.1/4.9亿元，2028上调约6.2亿元\", \"implied_2026_Q4_CNY_100m\": \"203.0457401805\", \"implied_2026_Q4_yoy_pct\": \"14.75841487672168962732273480\", \"implied_FY_yoy_pct\": \"2.978536078319062247076618000\"}",
+          "unit": "qualitative-excerpt",
+          "status": "observed",
+          "definition_scope_fingerprint": "d50750844e0d61d455fb3c68b359455b0b3c07f8e49f41be064ff9ccb983b16e",
+          "event_key": "AP202611031831375931:publication:2026-11-03",
+          "evidence_id": "AP202611031831375931",
+          "canonical_value": {
+            "value": "{\"doc\": \"AP202611031831375931\", \"publisher\": \"开源证券\", \"date\": \"2026-11-03\", \"current\": [\"847.72\", \"891.75\", \"939.91\"], \"prior\": [\"851.8\", \"896.7\", \"933.7\"], \"prior_precision\": \"derived from rounded narrative 0.1亿元; no false hundredth precision\", \"change\": \"2026/2027下调约4.1/4.9亿元，2028上调约6.2亿元\", \"implied_2026_Q4_CNY_100m\": \"203.0457401805\", \"implied_2026_Q4_yoy_pct\": \"14.75841487672168962732273480\", \"implied_FY_yoy_pct\": \"2.978536078319062247076618000\"}",
+            "unit": "qualitative-excerpt",
+            "definition_scope_fingerprint": "d50750844e0d61d455fb3c68b359455b0b3c07f8e49f41be064ff9ccb983b16e",
+            "reconciliation_id": null
+          }
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611021831304660",
+      "metric": "东吴证券三季报后盈利预测及修订",
+      "frequency": "event-driven",
+      "period_semantics": "event-date",
+      "source": {
+        "immediate_publisher": "东方财富PDF分发",
+        "original_publisher": "东吴证券",
+        "publisher_type": "broker-research",
+        "source_class": "original-research",
+        "canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611021831304660_1.pdf"
+      },
+      "document": {
+        "document_id": "AP202611021831304660",
+        "title": "公司2026三季报点评：直销夯实塔基，行稳必定致远",
+        "published_at": "2026-11-02",
+        "canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611021831304660_1.pdf"
+      },
+      "canonical_unit": "qualitative-excerpt",
+      "scope": {
+        "geographies": [
+          "CN"
+        ],
+        "industries": [
+          "baijiu"
+        ],
+        "product_scope": "贵州茅台酒；明确区分系列酒",
+        "population": "贵州茅台、渠道及署名研究机构",
+        "measurement_basis": "observed attributable forecast statement or historical broker price observation; future forecast values are not realized issuer profits"
+      },
+      "data_vintage": "2026-11-02",
+      "artifact": {
+        "identity": "sha256:e55d0761ee7184cb1c13caf98cf9be971c38b9b928952a6837b96f62301658b2",
+        "sha256": "e55d0761ee7184cb1c13caf98cf9be971c38b9b928952a6837b96f62301658b2"
+      },
+      "source_document_identity": {
+        "source_canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611021831304660_1.pdf",
+        "document_canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611021831304660_1.pdf",
+        "document_id": "AP202611021831304660",
+        "artifact_sha256": "e55d0761ee7184cb1c13caf98cf9be971c38b9b928952a6837b96f62301658b2",
+        "binding_sha256": "53b80ce447a3ec5f6d52d84b73108232a2468b754722dc19f24b79e18fedd6c5"
+      },
+      "scope_fingerprint": "43e312e7d56350e0a55aa199361e43f0013f6daa876050502100e92a1d38ff68",
+      "reconciliations": [],
+      "lineage": {
+        "methodology_owner": "东吴证券",
+        "underlying_dataset_ids": [],
+        "underlying_report_ids": [
+          "AP202611021831304660:2026-11-02"
+        ],
+        "cited_source_ids": []
+      },
+      "runtime_evidence": {
+        "source_authority": "Medium",
+        "conclusion_evidence": "Medium",
+        "originality": "High",
+        "independence": "Medium",
+        "evidence_level": "Medium"
+      },
+      "lineage_id": "underlying:8bf41f1ec58f7b183c04ed292cd8742a4b6c5f2fa7885090d3f25d064c101215",
+      "values": [
+        {
+          "period": "2026-11-02",
+          "value": "{\"doc\": \"AP202611021831304660\", \"publisher\": \"东吴证券\", \"date\": \"2026-11-02\", \"current\": [\"837.23\", \"900.66\", \"936.58\"], \"prior\": [\"844.0\", \"911.5\", \"948.0\"], \"prior_precision\": \"0.1亿元\", \"change\": \"下调三年预测\", \"implied_2026_Q4_CNY_100m\": \"192.5557401805\", \"implied_2026_Q4_yoy_pct\": \"8.829623802421565254954996200\", \"implied_FY_yoy_pct\": \"1.704241684578715242202563200\"}",
+          "unit": "qualitative-excerpt",
+          "status": "observed",
+          "definition_scope_fingerprint": "43e312e7d56350e0a55aa199361e43f0013f6daa876050502100e92a1d38ff68",
+          "event_key": "AP202611021831304660:publication:2026-11-02",
+          "evidence_id": "AP202611021831304660",
+          "canonical_value": {
+            "value": "{\"doc\": \"AP202611021831304660\", \"publisher\": \"东吴证券\", \"date\": \"2026-11-02\", \"current\": [\"837.23\", \"900.66\", \"936.58\"], \"prior\": [\"844.0\", \"911.5\", \"948.0\"], \"prior_precision\": \"0.1亿元\", \"change\": \"下调三年预测\", \"implied_2026_Q4_CNY_100m\": \"192.5557401805\", \"implied_2026_Q4_yoy_pct\": \"8.829623802421565254954996200\", \"implied_FY_yoy_pct\": \"1.704241684578715242202563200\"}",
+            "unit": "qualitative-excerpt",
+            "definition_scope_fingerprint": "43e312e7d56350e0a55aa199361e43f0013f6daa876050502100e92a1d38ff68",
+            "reconciliation_id": null
+          }
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611011831287508",
+      "metric": "华鑫证券三季报后盈利预测及修订",
+      "frequency": "event-driven",
+      "period_semantics": "event-date",
+      "source": {
+        "immediate_publisher": "东方财富PDF分发",
+        "original_publisher": "华鑫证券",
+        "publisher_type": "broker-research",
+        "source_class": "original-research",
+        "canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611011831287508_1.pdf"
+      },
+      "document": {
+        "document_id": "AP202611011831287508",
+        "title": "公司事件点评报告：业绩稳增长，C端放量明显",
+        "published_at": "2026-10-31",
+        "canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611011831287508_1.pdf"
+      },
+      "canonical_unit": "qualitative-excerpt",
+      "scope": {
+        "geographies": [
+          "CN"
+        ],
+        "industries": [
+          "baijiu"
+        ],
+        "product_scope": "贵州茅台酒；明确区分系列酒",
+        "population": "贵州茅台、渠道及署名研究机构",
+        "measurement_basis": "observed attributable forecast statement or historical broker price observation; future forecast values are not realized issuer profits"
+      },
+      "data_vintage": "2026-10-31",
+      "artifact": {
+        "identity": "sha256:bdf928e75e3402ec8a0ececf7ae0d82ad228e24b3b152b7c9052c14d5febd5d9",
+        "sha256": "bdf928e75e3402ec8a0ececf7ae0d82ad228e24b3b152b7c9052c14d5febd5d9"
+      },
+      "source_document_identity": {
+        "source_canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611011831287508_1.pdf",
+        "document_canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611011831287508_1.pdf",
+        "document_id": "AP202611011831287508",
+        "artifact_sha256": "bdf928e75e3402ec8a0ececf7ae0d82ad228e24b3b152b7c9052c14d5febd5d9",
+        "binding_sha256": "aa8082a46322a7612b969a46248419a749209c7403809b86572a8f33dbd513e3"
+      },
+      "scope_fingerprint": "05bc71ada8ea66c1c97d9bb3c257353964cf9219dff13e85acc06de2fd991d64",
+      "reconciliations": [],
+      "lineage": {
+        "methodology_owner": "华鑫证券",
+        "underlying_dataset_ids": [],
+        "underlying_report_ids": [
+          "AP202611011831287508:2026-10-31"
+        ],
+        "cited_source_ids": []
+      },
+      "runtime_evidence": {
+        "source_authority": "Medium",
+        "conclusion_evidence": "Medium",
+        "originality": "High",
+        "independence": "Medium",
+        "evidence_level": "Medium"
+      },
+      "lineage_id": "underlying:319ef5364a3eaa17046ea488ae771f40c429d2ccb90dfd846b12d155e31394e8",
+      "values": [
+        {
+          "period": "2026-10-31",
+          "value": "{\"doc\": \"AP202611011831287508\", \"publisher\": \"华鑫证券\", \"date\": \"2026-10-31\", \"current\": [\"837.48\", \"889.90\", \"954.12\"], \"prior\": null, \"current_eps\": [\"66.98\", \"71.18\", \"76.31\"], \"prior_eps\": [\"68.82\", \"73.13\", \"78.37\"], \"change\": \"每股收益三年预测均下调；不将EPS前值逆算成利润前值\", \"implied_2026_Q4_CNY_100m\": \"192.8057401805\", \"implied_2026_Q4_yoy_pct\": \"8.970920062533579658490929000\", \"implied_FY_yoy_pct\": \"1.734610950397121986837311900\"}",
+          "unit": "qualitative-excerpt",
+          "status": "observed",
+          "definition_scope_fingerprint": "05bc71ada8ea66c1c97d9bb3c257353964cf9219dff13e85acc06de2fd991d64",
+          "event_key": "AP202611011831287508:publication:2026-10-31",
+          "evidence_id": "AP202611011831287508",
+          "canonical_value": {
+            "value": "{\"doc\": \"AP202611011831287508\", \"publisher\": \"华鑫证券\", \"date\": \"2026-10-31\", \"current\": [\"837.48\", \"889.90\", \"954.12\"], \"prior\": null, \"current_eps\": [\"66.98\", \"71.18\", \"76.31\"], \"prior_eps\": [\"68.82\", \"73.13\", \"78.37\"], \"change\": \"每股收益三年预测均下调；不将EPS前值逆算成利润前值\", \"implied_2026_Q4_CNY_100m\": \"192.8057401805\", \"implied_2026_Q4_yoy_pct\": \"8.970920062533579658490929000\", \"implied_FY_yoy_pct\": \"1.734610950397121986837311900\"}",
+            "unit": "qualitative-excerpt",
+            "definition_scope_fingerprint": "05bc71ada8ea66c1c97d9bb3c257353964cf9219dff13e85acc06de2fd991d64",
+            "reconciliation_id": null
+          }
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611021831307711",
+      "metric": "群益证券三季报后盈利预测及修订",
+      "frequency": "event-driven",
+      "period_semantics": "event-date",
+      "source": {
+        "immediate_publisher": "东方财富PDF分发",
+        "original_publisher": "群益证券",
+        "publisher_type": "broker-research",
+        "source_class": "original-research",
+        "canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611021831307711_1.pdf"
+      },
+      "document": {
+        "document_id": "AP202611021831307711",
+        "title": "市场化调整成效显著，Q3符合预期",
+        "published_at": "2026-11-02",
+        "canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611021831307711_1.pdf"
+      },
+      "canonical_unit": "qualitative-excerpt",
+      "scope": {
+        "geographies": [
+          "CN"
+        ],
+        "industries": [
+          "baijiu"
+        ],
+        "product_scope": "贵州茅台酒；明确区分系列酒",
+        "population": "贵州茅台、渠道及署名研究机构",
+        "measurement_basis": "observed attributable forecast statement or historical broker price observation; future forecast values are not realized issuer profits"
+      },
+      "data_vintage": "2026-11-02",
+      "artifact": {
+        "identity": "sha256:817f0dce95965f8f1021dad08568e9aa5a427f58ebaa04df69a5c3bdc228ec1c",
+        "sha256": "817f0dce95965f8f1021dad08568e9aa5a427f58ebaa04df69a5c3bdc228ec1c"
+      },
+      "source_document_identity": {
+        "source_canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611021831307711_1.pdf",
+        "document_canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202611021831307711_1.pdf",
+        "document_id": "AP202611021831307711",
+        "artifact_sha256": "817f0dce95965f8f1021dad08568e9aa5a427f58ebaa04df69a5c3bdc228ec1c",
+        "binding_sha256": "832a52e29cfa7c0095ebcae1f9b91c0e01eb5928d0f87d2bb008a36fc695fb9b"
+      },
+      "scope_fingerprint": "d8cd492d933740b7024b0eb5ba7fda148efb64d0e70319753dd02c8512c30322",
+      "reconciliations": [],
+      "lineage": {
+        "methodology_owner": "群益证券",
+        "underlying_dataset_ids": [],
+        "underlying_report_ids": [
+          "AP202611021831307711:2026-11-02"
+        ],
+        "cited_source_ids": []
+      },
+      "runtime_evidence": {
+        "source_authority": "Medium",
+        "conclusion_evidence": "Medium",
+        "originality": "High",
+        "independence": "Medium",
+        "evidence_level": "Medium"
+      },
+      "lineage_id": "underlying:26f8e1c23cf3c34e4f727763edf17cd21bd69e3e76b287fdfcbf214133951f31",
+      "values": [
+        {
+          "period": "2026-11-02",
+          "value": "{\"doc\": \"AP202611021831307711\", \"publisher\": \"群益证券\", \"date\": \"2026-11-02\", \"current\": [\"851.53\", \"916.24\", \"968.09\"], \"prior\": [\"851.53\", \"916.24\", \"968.09\"], \"prior_precision\": \"report explicitly says maintain forecast\", \"change\": \"维持盈利预测\", \"implied_2026_Q4_CNY_100m\": \"206.8557401805\", \"implied_2026_Q4_yoy_pct\": \"16.91176988082878913721035010\", \"implied_FY_yoy_pct\": \"3.441363689391581035310188000\"}",
+          "unit": "qualitative-excerpt",
+          "status": "observed",
+          "definition_scope_fingerprint": "d8cd492d933740b7024b0eb5ba7fda148efb64d0e70319753dd02c8512c30322",
+          "event_key": "AP202611021831307711:publication:2026-11-02",
+          "evidence_id": "AP202611021831307711",
+          "canonical_value": {
+            "value": "{\"doc\": \"AP202611021831307711\", \"publisher\": \"群益证券\", \"date\": \"2026-11-02\", \"current\": [\"851.53\", \"916.24\", \"968.09\"], \"prior\": [\"851.53\", \"916.24\", \"968.09\"], \"prior_precision\": \"report explicitly says maintain forecast\", \"change\": \"维持盈利预测\", \"implied_2026_Q4_CNY_100m\": \"206.8557401805\", \"implied_2026_Q4_yoy_pct\": \"16.91176988082878913721035010\", \"implied_FY_yoy_pct\": \"3.441363689391581035310188000\"}",
+            "unit": "qualitative-excerpt",
+            "definition_scope_fingerprint": "d8cd492d933740b7024b0eb5ba7fda148efb64d0e70319753dd02c8512c30322",
+            "reconciliation_id": null
+          }
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202603231820696581",
+      "metric": "国金2026年3月非标价格观察与厂商风险归属分析",
+      "frequency": "event-driven",
+      "period_semantics": "event-date",
+      "source": {
+        "immediate_publisher": "东方财富PDF分发",
+        "original_publisher": "国金证券",
+        "publisher_type": "broker-research",
+        "source_class": "original-research",
+        "canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202603231820696581_1.pdf"
+      },
+      "document": {
+        "document_id": "AP202603231820696581",
+        "title": "市场化转型专题：量价归位与渠道重构",
+        "published_at": "2026-03-22",
+        "canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202603231820696581_1.pdf"
+      },
+      "canonical_unit": "qualitative-excerpt",
+      "scope": {
+        "geographies": [
+          "CN"
+        ],
+        "industries": [
+          "baijiu"
+        ],
+        "product_scope": "贵州茅台酒；明确区分系列酒",
+        "population": "贵州茅台、渠道及署名研究机构",
+        "measurement_basis": "observed attributable forecast statement or historical broker price observation; future forecast values are not realized issuer profits"
+      },
+      "data_vintage": "2026-03-22",
+      "artifact": {
+        "identity": "sha256:bd34c3732e4430cfddaf57a0bd68068929b964d32272b2265c31fb0880277be6",
+        "sha256": "bd34c3732e4430cfddaf57a0bd68068929b964d32272b2265c31fb0880277be6"
+      },
+      "source_document_identity": {
+        "source_canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202603231820696581_1.pdf",
+        "document_canonical_url": "https://pdf.dfcfw.com/pdf/H3_AP202603231820696581_1.pdf",
+        "document_id": "AP202603231820696581",
+        "artifact_sha256": "bd34c3732e4430cfddaf57a0bd68068929b964d32272b2265c31fb0880277be6",
+        "binding_sha256": "fface243d323eac3eb8d75a4c7424f23de3dbfbc6193ed785ec1007630cd81f6"
+      },
+      "scope_fingerprint": "a2183a2030ab5fed0429279136e2709b08c05b9b7abfab6ced1aed6cba3bfe46",
+      "reconciliations": [],
+      "lineage": {
+        "methodology_owner": "国金证券",
+        "underlying_dataset_ids": [],
+        "underlying_report_ids": [
+          "AP202603231820696581:2026-03-22"
+        ],
+        "cited_source_ids": [
+          "i茅台",
+          "微酒",
+          "国酒时空",
+          "茅粉鲁智深"
+        ]
+      },
+      "runtime_evidence": {
+        "source_authority": "Medium",
+        "conclusion_evidence": "Medium",
+        "originality": "High",
+        "independence": "Medium",
+        "evidence_level": "Medium"
+      },
+      "lineage_id": "underlying:b016844d818b1efe04dfa5bd889f4d01aa727332dc93520eac4c9d8e9509bcec",
+      "values": [
+        {
+          "period": "2026-03-22",
+          "value": "[{\"product\": \"精品53度500ml\", \"old\": \"3299\", \"new\": \"2299\", \"change_pct\": \"-30.31221582297665959381630797\"}, {\"product\": \"43度飞天500ml\", \"old\": \"1099\", \"new\": \"829\", \"change_pct\": \"-24.56778889899909008189262966\"}, {\"product\": \"53度飞天1L\", \"old\": \"3799\", \"new\": \"2989\", \"change_pct\": \"-21.32140036851803106080547513\"}, {\"product\": \"53度飞天100ml\", \"old\": \"399\", \"new\": \"299\", \"change_pct\": \"-25.06265664160401002506265664\"}]；报告p8称物权不转移、约5%佣金；p14称公司更主动承担需求周期风险。此为券商历史观察，不是11月全渠道现价或所有渠道统一佣金。",
+          "unit": "qualitative-excerpt",
+          "status": "observed",
+          "definition_scope_fingerprint": "a2183a2030ab5fed0429279136e2709b08c05b9b7abfab6ced1aed6cba3bfe46",
+          "event_key": "AP202603231820696581:publication:2026-03-22",
+          "evidence_id": "AP202603231820696581",
+          "canonical_value": {
+            "value": "[{\"product\": \"精品53度500ml\", \"old\": \"3299\", \"new\": \"2299\", \"change_pct\": \"-30.31221582297665959381630797\"}, {\"product\": \"43度飞天500ml\", \"old\": \"1099\", \"new\": \"829\", \"change_pct\": \"-24.56778889899909008189262966\"}, {\"product\": \"53度飞天1L\", \"old\": \"3799\", \"new\": \"2989\", \"change_pct\": \"-21.32140036851803106080547513\"}, {\"product\": \"53度飞天100ml\", \"old\": \"399\", \"new\": \"299\", \"change_pct\": \"-25.06265664160401002506265664\"}]；报告p8称物权不转移、约5%佣金；p14称公司更主动承担需求周期风险。此为券商历史观察，不是11月全渠道现价或所有渠道统一佣金。",
+            "unit": "qualitative-excerpt",
+            "definition_scope_fingerprint": "a2183a2030ab5fed0429279136e2709b08c05b9b7abfab6ced1aed6cba3bfe46",
+            "reconciliation_id": null
+          }
+        }
+      ]
+    }
+  ],
+  "unresolved_claims": [],
+  "ledger_path": "/Users/brian_huang/repos/ah-research/data/filings/600519.SH/research/ak-exploration-2026-11-05-ledger.json",
+  "ledger_sha256": "809f4fb580b5084ba311ff664de82b9731680854b9153aecc9a64e9f87613d03",
+  "status": "accepted",
+  "industry_bundle": null
+}

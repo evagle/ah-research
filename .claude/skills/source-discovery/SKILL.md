@@ -595,10 +595,10 @@ document/announcement ID, status, URL, and replacement relationship.
 
 One failed request never proves permanent closure.
 
-For static source-to-source transitions, only declared `fallbacks` are
-executable. Broad dynamic discovery and `:secondary-reconstruction` use the
+Only declared `fallbacks` are executable route transitions. Broad dynamic
+discovery and `:secondary-reconstruction` use the
 declared `open-web-search` route family instead: search-result domains may be
-uncataloged and need not be enumerated in advance. Adjacent alternatives remain
+uncataloged and need not be enumerated in advance. Adjacent alternatives are
 guidance only; they may help with a changed or related claim, but they cannot
 stand in for an unavailable same-function route. Record the scope change and
 source boundary before using any adjacent evidence.

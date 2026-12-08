@@ -10,8 +10,8 @@ Personal A-shares + HK stock research platform.
 
 - 海康威视（002415.SZ）：[HTML 阅读版](profiles/002415.SZ-2026-09-29-v2.html) · [Markdown 研究源文件](profiles/002415.SZ-2026-09-29-v2.md)。最新跟踪至2026-11-05，含三季报、现金与库存变化及治理补充；完整历史监管核查和行业可比序列仍待完善。
 - 贵州茅台（600519.SH）：[HTML 阅读版](profiles/600519.SH-2026-11-05.html) · [Markdown 研究源文件](profiles/600519.SH-2026-11-05.md)。历史版本保留在 `profiles/`。
-- 腾讯控股（00700.HK）：[HTML 阅读版](profiles/00700.HK-2026-08-02.html) · [Markdown 研究源文件](profiles/00700.HK-2026-08-02.md)。
-- Airbnb（ABNB.US）：[最新财报研究](profiles/ABNB.US-2026-09-18.md) · [来源与证据边界](data/filings/ABNB.US/research/source-index.md)。
+- 腾讯控股（00700.HK）：[HTML 阅读版](profiles/00700.HK-2026-11-22.html) · [Markdown 研究源文件](profiles/00700.HK-2026-11-22.md)。三季度财务与AI进展更新，保留十年年度表；公告全文及分部、非IFRS数据仍待补充。[上一版](profiles/00700.HK-2026-08-02.html)保留。
+- Airbnb（ABNB.US）：[HTML 阅读版](profiles/ABNB.US-2026-11-28.html) · [Markdown 研究源文件](profiles/ABNB.US-2026-11-28.md) · [来源与证据边界](data/filings/ABNB.US/research/source-index.md)。按 `value-profile` 模板覆盖 2016–2025 十个年度数据点和 2026Q1–Q3，重点分析 Q3 后市场提高认可度的业务、战略与财务依据。
 
 ## Features
 

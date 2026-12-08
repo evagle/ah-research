@@ -1,0 +1,1243 @@
+{
+  "claim_ledgers": [
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611041831416424",
+      "request_scope_fingerprint": "519ab30e6d8fe64cfae4638a62f6c4b0e6d4838fc000031b9fb8288f198f68a9",
+      "absence_claim": false,
+      "status": "accepted",
+      "applicable_routes": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report"
+        },
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "prospectus"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "listing-application"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "industry-overview"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "methodology-appendix"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "association-report"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "archive"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "subject_relation": "broad-dynamic",
+          "document_type": "broad-dynamic"
+        }
+      ],
+      "attempts": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report",
+          "query_variant": "https://pdf.dfcfw.com/pdf/H3_AP202611041831416424_1.pdf",
+          "started_at": "2026-11-05T15:18:29.879467+00:00",
+          "completed_at": "2026-11-05T15:18:29.879467+00:00",
+          "artifact_identity": "sha256:f1c0cc4ed1115f3a15611390b9aa1c55ebb64ec6b0dce519df3c0820784dd2b3",
+          "lineage_id": "underlying:356608492c3bd0dbb390907913da83c56ed2306e9cea23414090332c7c8ffe48",
+          "terminal_reason": "accepted",
+          "acceptance_failures": []
+        }
+      ],
+      "acceptance_failures": [],
+      "accepted_evidence": {
+        "candidate_document_id": "AP202611041831416424",
+        "artifact_identity": "sha256:f1c0cc4ed1115f3a15611390b9aa1c55ebb64ec6b0dce519df3c0820784dd2b3",
+        "lineage_id": "underlying:356608492c3bd0dbb390907913da83c56ed2306e9cea23414090332c7c8ffe48"
+      },
+      "conflict_evidence": null,
+      "gate": {
+        "outcome": "passed",
+        "failures": []
+      },
+      "next_escalation": null,
+      "skipped_after_acceptance": [
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        }
+      ],
+      "unattempted_routes": []
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611031831375931",
+      "request_scope_fingerprint": "d50750844e0d61d455fb3c68b359455b0b3c07f8e49f41be064ff9ccb983b16e",
+      "absence_claim": false,
+      "status": "accepted",
+      "applicable_routes": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report"
+        },
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "prospectus"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "listing-application"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "industry-overview"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "methodology-appendix"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "association-report"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "archive"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "subject_relation": "broad-dynamic",
+          "document_type": "broad-dynamic"
+        }
+      ],
+      "attempts": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report",
+          "query_variant": "https://pdf.dfcfw.com/pdf/H3_AP202611031831375931_1.pdf",
+          "started_at": "2026-11-05T15:18:29.879467+00:00",
+          "completed_at": "2026-11-05T15:18:29.879467+00:00",
+          "artifact_identity": "sha256:9f5adfd233ea9227b3c5c0be67c67ab8b51c3efc0e6e68c62d6c9938c40a5e85",
+          "lineage_id": "underlying:873f99e363b11f3ae39f8b57b5835339978bcd6d8948604bba701d052b7440ae",
+          "terminal_reason": "accepted",
+          "acceptance_failures": []
+        }
+      ],
+      "acceptance_failures": [],
+      "accepted_evidence": {
+        "candidate_document_id": "AP202611031831375931",
+        "artifact_identity": "sha256:9f5adfd233ea9227b3c5c0be67c67ab8b51c3efc0e6e68c62d6c9938c40a5e85",
+        "lineage_id": "underlying:873f99e363b11f3ae39f8b57b5835339978bcd6d8948604bba701d052b7440ae"
+      },
+      "conflict_evidence": null,
+      "gate": {
+        "outcome": "passed",
+        "failures": []
+      },
+      "next_escalation": null,
+      "skipped_after_acceptance": [
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        }
+      ],
+      "unattempted_routes": []
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611021831304660",
+      "request_scope_fingerprint": "43e312e7d56350e0a55aa199361e43f0013f6daa876050502100e92a1d38ff68",
+      "absence_claim": false,
+      "status": "accepted",
+      "applicable_routes": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report"
+        },
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "prospectus"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "listing-application"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "industry-overview"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "methodology-appendix"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "association-report"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "archive"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "subject_relation": "broad-dynamic",
+          "document_type": "broad-dynamic"
+        }
+      ],
+      "attempts": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report",
+          "query_variant": "https://pdf.dfcfw.com/pdf/H3_AP202611021831304660_1.pdf",
+          "started_at": "2026-11-05T15:18:29.879467+00:00",
+          "completed_at": "2026-11-05T15:18:29.879467+00:00",
+          "artifact_identity": "sha256:e55d0761ee7184cb1c13caf98cf9be971c38b9b928952a6837b96f62301658b2",
+          "lineage_id": "underlying:8bf41f1ec58f7b183c04ed292cd8742a4b6c5f2fa7885090d3f25d064c101215",
+          "terminal_reason": "accepted",
+          "acceptance_failures": []
+        }
+      ],
+      "acceptance_failures": [],
+      "accepted_evidence": {
+        "candidate_document_id": "AP202611021831304660",
+        "artifact_identity": "sha256:e55d0761ee7184cb1c13caf98cf9be971c38b9b928952a6837b96f62301658b2",
+        "lineage_id": "underlying:8bf41f1ec58f7b183c04ed292cd8742a4b6c5f2fa7885090d3f25d064c101215"
+      },
+      "conflict_evidence": null,
+      "gate": {
+        "outcome": "passed",
+        "failures": []
+      },
+      "next_escalation": null,
+      "skipped_after_acceptance": [
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        }
+      ],
+      "unattempted_routes": []
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611011831287508",
+      "request_scope_fingerprint": "05bc71ada8ea66c1c97d9bb3c257353964cf9219dff13e85acc06de2fd991d64",
+      "absence_claim": false,
+      "status": "accepted",
+      "applicable_routes": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report"
+        },
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "prospectus"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "listing-application"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "industry-overview"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "methodology-appendix"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "association-report"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "archive"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "subject_relation": "broad-dynamic",
+          "document_type": "broad-dynamic"
+        }
+      ],
+      "attempts": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report",
+          "query_variant": "https://pdf.dfcfw.com/pdf/H3_AP202611011831287508_1.pdf",
+          "started_at": "2026-11-05T15:18:29.879467+00:00",
+          "completed_at": "2026-11-05T15:18:29.879467+00:00",
+          "artifact_identity": "sha256:bdf928e75e3402ec8a0ececf7ae0d82ad228e24b3b152b7c9052c14d5febd5d9",
+          "lineage_id": "underlying:319ef5364a3eaa17046ea488ae771f40c429d2ccb90dfd846b12d155e31394e8",
+          "terminal_reason": "accepted",
+          "acceptance_failures": []
+        }
+      ],
+      "acceptance_failures": [],
+      "accepted_evidence": {
+        "candidate_document_id": "AP202611011831287508",
+        "artifact_identity": "sha256:bdf928e75e3402ec8a0ececf7ae0d82ad228e24b3b152b7c9052c14d5febd5d9",
+        "lineage_id": "underlying:319ef5364a3eaa17046ea488ae771f40c429d2ccb90dfd846b12d155e31394e8"
+      },
+      "conflict_evidence": null,
+      "gate": {
+        "outcome": "passed",
+        "failures": []
+      },
+      "next_escalation": null,
+      "skipped_after_acceptance": [
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        }
+      ],
+      "unattempted_routes": []
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611021831307711",
+      "request_scope_fingerprint": "d8cd492d933740b7024b0eb5ba7fda148efb64d0e70319753dd02c8512c30322",
+      "absence_claim": false,
+      "status": "accepted",
+      "applicable_routes": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report"
+        },
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "prospectus"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "listing-application"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "industry-overview"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "methodology-appendix"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "association-report"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "archive"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "subject_relation": "broad-dynamic",
+          "document_type": "broad-dynamic"
+        }
+      ],
+      "attempts": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report",
+          "query_variant": "https://pdf.dfcfw.com/pdf/H3_AP202611021831307711_1.pdf",
+          "started_at": "2026-11-05T15:18:29.879467+00:00",
+          "completed_at": "2026-11-05T15:18:29.879467+00:00",
+          "artifact_identity": "sha256:817f0dce95965f8f1021dad08568e9aa5a427f58ebaa04df69a5c3bdc228ec1c",
+          "lineage_id": "underlying:26f8e1c23cf3c34e4f727763edf17cd21bd69e3e76b287fdfcbf214133951f31",
+          "terminal_reason": "accepted",
+          "acceptance_failures": []
+        }
+      ],
+      "acceptance_failures": [],
+      "accepted_evidence": {
+        "candidate_document_id": "AP202611021831307711",
+        "artifact_identity": "sha256:817f0dce95965f8f1021dad08568e9aa5a427f58ebaa04df69a5c3bdc228ec1c",
+        "lineage_id": "underlying:26f8e1c23cf3c34e4f727763edf17cd21bd69e3e76b287fdfcbf214133951f31"
+      },
+      "conflict_evidence": null,
+      "gate": {
+        "outcome": "passed",
+        "failures": []
+      },
+      "next_escalation": null,
+      "skipped_after_acceptance": [
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        }
+      ],
+      "unattempted_routes": []
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202603231820696581",
+      "request_scope_fingerprint": "a2183a2030ab5fed0429279136e2709b08c05b9b7abfab6ced1aed6cba3bfe46",
+      "absence_claim": false,
+      "status": "accepted",
+      "applicable_routes": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report"
+        },
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "prospectus"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "listing-application"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "industry-overview"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "methodology-appendix"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "association-report"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "archive"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "subject_relation": "broad-dynamic",
+          "document_type": "broad-dynamic"
+        }
+      ],
+      "attempts": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report",
+          "query_variant": "https://pdf.dfcfw.com/pdf/H3_AP202603231820696581_1.pdf",
+          "started_at": "2026-11-05T15:18:29.879467+00:00",
+          "completed_at": "2026-11-05T15:18:29.879467+00:00",
+          "artifact_identity": "sha256:bd34c3732e4430cfddaf57a0bd68068929b964d32272b2265c31fb0880277be6",
+          "lineage_id": "underlying:b016844d818b1efe04dfa5bd889f4d01aa727332dc93520eac4c9d8e9509bcec",
+          "terminal_reason": "accepted",
+          "acceptance_failures": []
+        }
+      ],
+      "acceptance_failures": [],
+      "accepted_evidence": {
+        "candidate_document_id": "AP202603231820696581",
+        "artifact_identity": "sha256:bd34c3732e4430cfddaf57a0bd68068929b964d32272b2265c31fb0880277be6",
+        "lineage_id": "underlying:b016844d818b1efe04dfa5bd889f4d01aa727332dc93520eac4c9d8e9509bcec"
+      },
+      "conflict_evidence": null,
+      "gate": {
+        "outcome": "passed",
+        "failures": []
+      },
+      "next_escalation": null,
+      "skipped_after_acceptance": [
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "reason": "attributed positive statement accepted; no source exhaustiveness claimed"
+        }
+      ],
+      "unattempted_routes": []
+    }
+  ],
+  "planner_inventory_receipts": [
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611041831416424",
+      "request_scope_fingerprint": "519ab30e6d8fe64cfae4638a62f6c4b0e6d4838fc000031b9fb8288f198f68a9",
+      "planner_inputs": {
+        "request_identity": {
+          "claim_id": "moutai-ak-explore-AP202611041831416424",
+          "request_scope_fingerprint": "519ab30e6d8fe64cfae4638a62f6c4b0e6d4838fc000031b9fb8288f198f68a9",
+          "request_content_sha256": "a2e08d0cb93c68168cbd1aefd497665a97fd956a2473cfbd83b83550fa80bd12"
+        },
+        "source_function": "attributed-broker-research",
+        "maintained_profiles": [],
+        "relation_records": [],
+        "bound_routes": [
+          {
+            "route_id": "bound-aktools-pdf",
+            "subject_relation": "bound-local",
+            "document_type": "cached-broker-report",
+            "route_binding_sha256": "f6448dcb1e973a3c59631f5799c7693f89b0c3bd7f84c201e108d234c87abb18"
+          }
+        ],
+        "as_of": "2026-11-05",
+        "effective_planning_time": "2026-11-05T15:18:29.879467+00:00",
+        "vocabulary_identity": {
+          "content_sha256": "185310e999802b2376bd39453abed44fd8351db16a9d65bee715c11d1bef9814"
+        },
+        "reachability_identity": {
+          "content_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+        },
+        "route_inventory_sha256": "68e03815d032fcb42e035ea8f182eb7a3e6800c7706285ea8667b24ea40a1f80"
+      },
+      "planner_input_fingerprint": "639b327eac3395ba97c92cdb911df3dd19d09eb2b44d88f2d2ec1147cc3a6a97",
+      "route_inventory": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report"
+        },
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "prospectus"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "listing-application"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "industry-overview"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "methodology-appendix"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "association-report"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "archive"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "subject_relation": "broad-dynamic",
+          "document_type": "broad-dynamic"
+        }
+      ],
+      "content_sha256": "a051fe2f67e99097c3edf47c923935d795434abf847d7b34cddf57c6ae3fcfe3"
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611031831375931",
+      "request_scope_fingerprint": "d50750844e0d61d455fb3c68b359455b0b3c07f8e49f41be064ff9ccb983b16e",
+      "planner_inputs": {
+        "request_identity": {
+          "claim_id": "moutai-ak-explore-AP202611031831375931",
+          "request_scope_fingerprint": "d50750844e0d61d455fb3c68b359455b0b3c07f8e49f41be064ff9ccb983b16e",
+          "request_content_sha256": "c5e5f18438444e6f2792556baab2849aa17e7167e07e5bd507927994e391fd1b"
+        },
+        "source_function": "attributed-broker-research",
+        "maintained_profiles": [],
+        "relation_records": [],
+        "bound_routes": [
+          {
+            "route_id": "bound-aktools-pdf",
+            "subject_relation": "bound-local",
+            "document_type": "cached-broker-report",
+            "route_binding_sha256": "f6448dcb1e973a3c59631f5799c7693f89b0c3bd7f84c201e108d234c87abb18"
+          }
+        ],
+        "as_of": "2026-11-05",
+        "effective_planning_time": "2026-11-05T15:18:29.879467+00:00",
+        "vocabulary_identity": {
+          "content_sha256": "185310e999802b2376bd39453abed44fd8351db16a9d65bee715c11d1bef9814"
+        },
+        "reachability_identity": {
+          "content_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+        },
+        "route_inventory_sha256": "68e03815d032fcb42e035ea8f182eb7a3e6800c7706285ea8667b24ea40a1f80"
+      },
+      "planner_input_fingerprint": "233ab3e0e6926f575512e8556bfe68cee26cee751235fb72f3d0f7b71732ae41",
+      "route_inventory": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report"
+        },
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "prospectus"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "listing-application"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "industry-overview"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "methodology-appendix"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "association-report"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "archive"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "subject_relation": "broad-dynamic",
+          "document_type": "broad-dynamic"
+        }
+      ],
+      "content_sha256": "2f0af61159a5ebe69ec16d0ce00662b02fb446f990fd8db5174b248362909bd8"
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611021831304660",
+      "request_scope_fingerprint": "43e312e7d56350e0a55aa199361e43f0013f6daa876050502100e92a1d38ff68",
+      "planner_inputs": {
+        "request_identity": {
+          "claim_id": "moutai-ak-explore-AP202611021831304660",
+          "request_scope_fingerprint": "43e312e7d56350e0a55aa199361e43f0013f6daa876050502100e92a1d38ff68",
+          "request_content_sha256": "40cc983d8e554bec3b253f12f498dfbbd2559a2cde47d1d9487f03fb9c6bc78c"
+        },
+        "source_function": "attributed-broker-research",
+        "maintained_profiles": [],
+        "relation_records": [],
+        "bound_routes": [
+          {
+            "route_id": "bound-aktools-pdf",
+            "subject_relation": "bound-local",
+            "document_type": "cached-broker-report",
+            "route_binding_sha256": "f6448dcb1e973a3c59631f5799c7693f89b0c3bd7f84c201e108d234c87abb18"
+          }
+        ],
+        "as_of": "2026-11-05",
+        "effective_planning_time": "2026-11-05T15:18:29.879467+00:00",
+        "vocabulary_identity": {
+          "content_sha256": "185310e999802b2376bd39453abed44fd8351db16a9d65bee715c11d1bef9814"
+        },
+        "reachability_identity": {
+          "content_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+        },
+        "route_inventory_sha256": "68e03815d032fcb42e035ea8f182eb7a3e6800c7706285ea8667b24ea40a1f80"
+      },
+      "planner_input_fingerprint": "1d41aefdca6c655062188d69a8e325329332d2bbe553479ea5d927b25acbdd9c",
+      "route_inventory": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report"
+        },
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "prospectus"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "listing-application"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "industry-overview"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "methodology-appendix"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "association-report"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "archive"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "subject_relation": "broad-dynamic",
+          "document_type": "broad-dynamic"
+        }
+      ],
+      "content_sha256": "0cf5120c798e286840adfdf378a1c443bb39d45dfbf03878751ccfda3a8ea329"
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611011831287508",
+      "request_scope_fingerprint": "05bc71ada8ea66c1c97d9bb3c257353964cf9219dff13e85acc06de2fd991d64",
+      "planner_inputs": {
+        "request_identity": {
+          "claim_id": "moutai-ak-explore-AP202611011831287508",
+          "request_scope_fingerprint": "05bc71ada8ea66c1c97d9bb3c257353964cf9219dff13e85acc06de2fd991d64",
+          "request_content_sha256": "148ed140d693751640fb537093dbe9dede581fc676e93f84924ee0a669b6ce59"
+        },
+        "source_function": "attributed-broker-research",
+        "maintained_profiles": [],
+        "relation_records": [],
+        "bound_routes": [
+          {
+            "route_id": "bound-aktools-pdf",
+            "subject_relation": "bound-local",
+            "document_type": "cached-broker-report",
+            "route_binding_sha256": "f6448dcb1e973a3c59631f5799c7693f89b0c3bd7f84c201e108d234c87abb18"
+          }
+        ],
+        "as_of": "2026-11-05",
+        "effective_planning_time": "2026-11-05T15:18:29.879467+00:00",
+        "vocabulary_identity": {
+          "content_sha256": "185310e999802b2376bd39453abed44fd8351db16a9d65bee715c11d1bef9814"
+        },
+        "reachability_identity": {
+          "content_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+        },
+        "route_inventory_sha256": "68e03815d032fcb42e035ea8f182eb7a3e6800c7706285ea8667b24ea40a1f80"
+      },
+      "planner_input_fingerprint": "82a3be7ca1b13e1734cf96310d794222c45b8ffbddb0e6112b26e91364999586",
+      "route_inventory": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report"
+        },
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "prospectus"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "listing-application"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "industry-overview"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "methodology-appendix"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "association-report"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "archive"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "subject_relation": "broad-dynamic",
+          "document_type": "broad-dynamic"
+        }
+      ],
+      "content_sha256": "ba3bf2dcee715bfb141b763cc5e2552c74fe662e03d3b3210dbbfbab35a2a651"
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202611021831307711",
+      "request_scope_fingerprint": "d8cd492d933740b7024b0eb5ba7fda148efb64d0e70319753dd02c8512c30322",
+      "planner_inputs": {
+        "request_identity": {
+          "claim_id": "moutai-ak-explore-AP202611021831307711",
+          "request_scope_fingerprint": "d8cd492d933740b7024b0eb5ba7fda148efb64d0e70319753dd02c8512c30322",
+          "request_content_sha256": "3186d73df2051358117a0b7fc2d2b1617c80374047d7500f578df9af3ff445f2"
+        },
+        "source_function": "attributed-broker-research",
+        "maintained_profiles": [],
+        "relation_records": [],
+        "bound_routes": [
+          {
+            "route_id": "bound-aktools-pdf",
+            "subject_relation": "bound-local",
+            "document_type": "cached-broker-report",
+            "route_binding_sha256": "f6448dcb1e973a3c59631f5799c7693f89b0c3bd7f84c201e108d234c87abb18"
+          }
+        ],
+        "as_of": "2026-11-05",
+        "effective_planning_time": "2026-11-05T15:18:29.879467+00:00",
+        "vocabulary_identity": {
+          "content_sha256": "185310e999802b2376bd39453abed44fd8351db16a9d65bee715c11d1bef9814"
+        },
+        "reachability_identity": {
+          "content_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+        },
+        "route_inventory_sha256": "68e03815d032fcb42e035ea8f182eb7a3e6800c7706285ea8667b24ea40a1f80"
+      },
+      "planner_input_fingerprint": "a7bd13c3402482d87fa32fc15a3bd4e629d50fcce15393e8338e5ec6bfd21d36",
+      "route_inventory": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report"
+        },
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "prospectus"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "listing-application"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "industry-overview"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "methodology-appendix"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "association-report"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "archive"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "subject_relation": "broad-dynamic",
+          "document_type": "broad-dynamic"
+        }
+      ],
+      "content_sha256": "91e02cbd8a4cc8c7d494692d2abfa7be3ae6eeb08b4278213572c7bb66018f48"
+    },
+    {
+      "schema_version": "1.0",
+      "claim_id": "moutai-ak-explore-AP202603231820696581",
+      "request_scope_fingerprint": "a2183a2030ab5fed0429279136e2709b08c05b9b7abfab6ced1aed6cba3bfe46",
+      "planner_inputs": {
+        "request_identity": {
+          "claim_id": "moutai-ak-explore-AP202603231820696581",
+          "request_scope_fingerprint": "a2183a2030ab5fed0429279136e2709b08c05b9b7abfab6ced1aed6cba3bfe46",
+          "request_content_sha256": "ab79202a4ec7bcb555aed8eff98eb5f4291483155f75bc8687d55cf7558454dc"
+        },
+        "source_function": "attributed-broker-research",
+        "maintained_profiles": [],
+        "relation_records": [],
+        "bound_routes": [
+          {
+            "route_id": "bound-aktools-pdf",
+            "subject_relation": "bound-local",
+            "document_type": "cached-broker-report",
+            "route_binding_sha256": "f6448dcb1e973a3c59631f5799c7693f89b0c3bd7f84c201e108d234c87abb18"
+          }
+        ],
+        "as_of": "2026-11-05",
+        "effective_planning_time": "2026-11-05T15:18:29.879467+00:00",
+        "vocabulary_identity": {
+          "content_sha256": "185310e999802b2376bd39453abed44fd8351db16a9d65bee715c11d1bef9814"
+        },
+        "reachability_identity": {
+          "content_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+        },
+        "route_inventory_sha256": "68e03815d032fcb42e035ea8f182eb7a3e6800c7706285ea8667b24ea40a1f80"
+      },
+      "planner_input_fingerprint": "c30077671017d4829be4c7ec4738223f9c90d604d987316cb3ff671657834ecb",
+      "route_inventory": [
+        {
+          "route_id": "bound-aktools-pdf",
+          "route_layer": 0,
+          "subject_relation": "bound-local",
+          "document_type": "cached-broker-report"
+        },
+        {
+          "route_id": "layer-4-prospectus",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "prospectus"
+        },
+        {
+          "route_id": "layer-4-listing-application",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "listing-application"
+        },
+        {
+          "route_id": "layer-4-industry-overview",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "industry-overview"
+        },
+        {
+          "route_id": "layer-4-methodology-appendix",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "methodology-appendix"
+        },
+        {
+          "route_id": "layer-4-association-report",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "association-report"
+        },
+        {
+          "route_id": "layer-4-archive",
+          "route_layer": 4,
+          "subject_relation": "document-type-expansion",
+          "document_type": "archive"
+        },
+        {
+          "route_id": "layer-5-broad-dynamic",
+          "route_layer": 5,
+          "subject_relation": "broad-dynamic",
+          "document_type": "broad-dynamic"
+        }
+      ],
+      "content_sha256": "10a47f03e4709c7bd1e9ac068895a65e976d6d5f17acb50874769ba5c57a7673"
+    }
+  ],
+  "scope": "six attributable broker statements only; portal and current official database observations have separate snapshot receipts, not fabricated strict industry or filing manifests"
+}

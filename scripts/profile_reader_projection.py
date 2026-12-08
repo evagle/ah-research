@@ -8,8 +8,10 @@ from dataclasses import dataclass
 COMMENT_PATTERN = re.compile(r"<!--.*?-->", re.DOTALL)
 READER_EXCLUDE_SECTION_MARKER = "<!-- reader-exclude-section -->"
 READER_METADATA_PATTERN = re.compile(
-    r"^\s*\*\*(引用|置信度|管理层口径校核|估值阻断|管理层否决)[:：]\*\*(.*)$",
+    r"^\s*\*\*(?P<label>引用|置信度|证据等级|管理层口径校核|估值阻断|管理层否决)"
+    r"[:：](?:\*\*(?P<outside>.*)|(?P<inside>.*?)\*\*)\s*$",
 )
+INLINE_READER_METADATA_PATTERN = re.compile(r"\s*\*\*(?:置信度|证据等级)[:：][^*]*\*\*")
 INTERNAL_GATE_PATTERN = re.compile(r"(?:估值阻断|管理层否决)[:：]")
 HEADING_PATTERN = re.compile(r"^(#{2,6})\s+\S")
 TABLE_LINE_PATTERN = re.compile(r"^\s*\|.*\|\s*$")
@@ -51,6 +53,7 @@ VISIBLE_LEAK_PATTERNS = (
     MACHINE_PARAGRAPH_PATTERN,
     WORKFLOW_STATE_PATTERN,
     INTERNAL_GATE_PATTERN,
+    re.compile(r"\*\*(?:置信度|证据等级)[:：]"),
     re.compile(r"机器引用清单"),
 )
 
@@ -235,7 +238,8 @@ def project_reader_markdown(source: str) -> ProjectionResult:
             continue
 
         end = index
-        if metadata.group(1) == "引用" and not metadata.group(2).strip():
+        metadata_value = metadata.group("outside") or metadata.group("inside") or ""
+        if metadata.group("label") == "引用" and not metadata_value.strip():
             cursor = index + 1
             while cursor < len(lines):
                 stripped = lines[cursor].strip()
@@ -258,6 +262,23 @@ def project_reader_markdown(source: str) -> ProjectionResult:
             )
         )
         index = end + 1
+
+    for line_number, line in enumerate(lines):
+        if line_number in removed:
+            continue
+        matches = tuple(INLINE_READER_METADATA_PATTERN.finditer(line))
+        if not matches:
+            continue
+        lines[line_number] = INLINE_READER_METADATA_PATTERN.sub("", line).rstrip()
+        for match in matches:
+            removals.append(
+                Removal(
+                    "reader-metadata",
+                    line_number + 1,
+                    line_number + 1,
+                    re.sub(r"\s+", " ", match.group()).strip()[:96],
+                )
+            )
 
     index = 0
     while index < len(lines):
