@@ -8,6 +8,8 @@ Personal A-shares + HK stock research platform.
 
 ## Company research
 
+研究档案索引：[GitHub Pages](https://evagle.github.io/ah-research/) · [仓库内入口](profiles/index.html)。
+
 - 海康威视（002415.SZ）：[HTML 阅读版](profiles/002415.SZ-2026-09-29-v2.html) · [Markdown 研究源文件](profiles/002415.SZ-2026-09-29-v2.md)。最新跟踪至2026-11-05，含三季报、现金与库存变化及治理补充；完整历史监管核查和行业可比序列仍待完善。
 - 贵州茅台（600519.SH）：[HTML 阅读版](profiles/600519.SH-2026-11-05.html) · [Markdown 研究源文件](profiles/600519.SH-2026-11-05.md)。历史版本保留在 `profiles/`。
 - 腾讯控股（00700.HK）：[HTML 阅读版](profiles/00700.HK-2026-11-22.html) · [Markdown 研究源文件](profiles/00700.HK-2026-11-22.md)。三季度财务与AI进展更新，保留十年年度表；公告全文及分部、非IFRS数据仍待补充。[上一版](profiles/00700.HK-2026-08-02.html)保留。
