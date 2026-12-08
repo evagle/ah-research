@@ -8,9 +8,10 @@ No previous sessions found.
 
 ## PR publishing authorization
 
-Brian authorizes Codex to publish repository changes without asking again: create a
-feature branch, commit, push, open a PR, review the complete diff, mark the PR ready,
-and merge it after all merge-safety checks pass.
+This authorization applies only to the `ah-research` repository and does not apply
+to any other repository. Brian authorizes Codex to publish changes here without
+asking again: create a feature branch, commit, push, open a PR, review the complete
+diff, mark the PR ready, and merge it after all merge-safety checks pass.
 
 Before merging, verify that the destination is `main`, the reviewed head is current,
 required CI passes, dependencies are included, and no unresolved review thread or
