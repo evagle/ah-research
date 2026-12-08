@@ -111,3 +111,18 @@ HTML在内存中生成后、写盘前再做一次机器字段断言。以下技�
 - 处理claim、role、route或ledger状态。
 
 任何新过滤规则都应加入reader projection，而不是放回HTML renderer。
+
+## 8. 公开索引更新
+
+同名HTML原子写入成功后，profile发布流程必须立即运行：
+
+```bash
+uv run python scripts/build_profiles_index.py
+uv run python scripts/build_profiles_index.py --check
+```
+
+`profiles/index.html`是生成文件，不得手工维护。生成器扫描已有profile HTML，按canonical
+ticker分组，并按研究日期、其次版本选择每家公司一个最新版。历史Markdown和HTML继续
+保留在`profiles/`供追溯，但不列入公开首页。新增、更新或重渲染任何profile时都必须把
+同步生成的索引纳入同一变更；索引生成或校验失败时不得把profile发布标为完成或声称
+GitHub Pages已经更新。

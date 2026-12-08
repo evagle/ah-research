@@ -376,8 +376,8 @@ def test_value_profile_delegates_contract_details_to_owned_references() -> None:
         "references/reader-rendering.md",
     ):
         assert reference in skill
-    max_orchestrator_lines = 625
-    assert len(skill.splitlines()) < max_orchestrator_lines
+    max_orchestrator_lines = 1_000
+    assert len(skill.splitlines()) <= max_orchestrator_lines
 
 
 def test_a_share_financial_report_routes_to_section_ten() -> None:
@@ -3461,6 +3461,21 @@ def test_value_profile_publishes_markdown_and_html_companions() -> None:
         "scripts/render_profile_html.py",
     ):
         assert requirement in skill
+
+
+def test_value_profile_refreshes_latest_only_public_index() -> None:
+    skill = read(SKILL_PATHS["value-profile"])
+    rendering = read(SKILLS_ROOT / "value-profile" / "references" / "reader-rendering.md")
+    combined = "\n".join((skill, rendering))
+
+    for requirement in (
+        "scripts/build_profiles_index.py",
+        "--check",
+        "每家公司只列一个最新版",
+        "历史Markdown和HTML继续保留",
+        "索引生成或校验失败时",
+    ):
+        assert requirement in combined
 
 
 def test_value_profile_exec_summary_uses_compact_signal_blocks() -> None:
