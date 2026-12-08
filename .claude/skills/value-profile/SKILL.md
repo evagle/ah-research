@@ -489,6 +489,8 @@ Acceptable后写中文终稿,填可见的`**引用:**`、`**置信度:**`和`**�
 
 每次消费Mode B草稿的CAS前及所有其他save前,统一运行`uv run python scripts/download_filings.py --revalidate <bound-annual-manifest-path>`和`uv run python scripts/build_event_manifest.py --revalidate <bound-event-manifest-path>`,A+H逐一重验证counterpart。然后生成完整draft并调用`uv run python scripts/publish_text_cas.py --source <draft-path> --target <profile-path> --expected-sha256 <baseline-profile-sha256> --guard <bound-annual-manifest-path>:<sha256> --guard <bound-event-manifest-path>:<sha256> --guard <counterpart-filing-manifest-path>:<sha256>`;非A+H省略counterpart guard,市场数据manifest建立后追加`--guard <bound-market-data-manifest-path>:<sha256>`。profile在任何save后必须是合法markdown;profile或任一绑定manifest并发变化时不得覆盖。Markdown每次成功保存后（包括简版或部分profile），先按`references/reader-rendering.md`执行不改变事实和判断的读者语气编辑，再运行`uv run python scripts/render_profile_html.py <profile-path>`；该命令必须依次完成reader projection、机器字段负向检查、删除后复检和纯HTML renderer，不能绕过projection直接渲染。机器字段删除明细只输出到stderr，stdout只返回同名HTML路径。HTML只用于阅读，不进入CAS或run-store；对用户优先返回HTML路径，同时保留Markdown路径供后续编辑和恢复。
 
+HTML成功写入后，必须按`references/reader-rendering.md`运行`uv run python scripts/build_profiles_index.py`及其`--check`校验，把更新后的`profiles/index.html`纳入同一变更。公开索引每家公司只列一个最新版；历史Markdown和HTML继续保留但不列入首页。索引生成或校验失败时，本次profile发布不得标为完成。
+
 ### Step 4 — Part 2 bulk mode (§Q1-§Q12)
 
 仅无`--section`的auto流程允许bulk;显式定向§Q时只更新已解析的一个section。显式定向§Q也必须先判定行业路由,不能依赖§1.1已经完成。
