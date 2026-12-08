@@ -2,6 +2,8 @@
 
 观察日：2026-11-28
 
+后续估值观察：2026-12-07（仅用于 §2.3 的同业估值比较）
+
 最新财报：2026Q3 Form 10-Q（未经审计，报告期截至 2026-09-30）
 
 审计基准：2025 Form 10-K
@@ -160,6 +162,16 @@ Reuters 报道的 12 个月远期 P/E 为 31.86 倍，高于 Booking 的 18.31 �
 
 **证据等级：Medium。**
 
+### 2026.9 同时改善来自同一条经营链
+
+核心市场、扩张市场、新客、App、利润率和每股价值并不是六个独立变化。Airbnb 先用本地支付、营销和针对性供给提高扩张市场的产品适配，再用搜索、定价、灵活支付和 RNPL 降低预订摩擦；新客进入后，App 承接登录、收藏、消息、支付和复购。供给侧则优先增加需求旺盛地区的可售间夜，而不是只追求房源数量。活跃房源增长高个位数，可售间夜增长更快，推动填充率和预订量提高。
+
+预订增长随后通过平台的低边际成本和 AI 客服转化为经营杠杆，回购再把公司利润转化为更快的每股增长。证据边界也很明确：2026 年前三季度营销费用增长 26%，高于收入增长 18%，说明部分新客和国际增长来自增加投入；Q3 净利率改善还包含约 1.35 亿美元所得税准备同比减少。调整后 EBITDA 利润率由 50%升至 52%，说明经营改善真实存在，但尚不能把全部增长归因于产品飞轮。
+
+**引用:** [2026Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm)；[Q3 股东信](https://www.sec.gov/Archives/edgar/data/1559720/000119312526449727/d437988dex991.htm)
+
+**证据等级：High（经营数据）；Medium（因果归纳）。**
+
 ## Part 1 — 定性分析
 
 ## §1 商业模式
@@ -236,7 +248,11 @@ Airbnb 同时处在全球住宿、短租和在线旅行市场。Booking 与 Expe
 
 ### §2.3 竞争对手营收净利对比
 
-Airbnb 的估值显著高于 Booking、Expedia 和 TripAdvisor，反映市场对其独特供给、增长和现金流的溢价。Booking Holdings 2025 年 gross travel bookings 为 1,861 亿美元、room nights 约 12 亿，均大于 Airbnb 的 913 亿美元 GBV 和 5.33 亿 Nights and Seats；Booking 的 alternative accommodations 规模也表明其已越过“只做酒店”的旧边界。由于各公司总额／净额收入、取消、支付、体验座位和营销口径不同，本版不把这些数字直接换算为市场份额。
+Airbnb 的估值显著高于 Booking、Expedia 和 TripAdvisor，反映市场对其独特供给和增长久期的溢价。2026 年 12 月 7 日，Airbnb 与 Booking 市值分别约为 1,099 亿和 1,106 亿美元，但 P/E 分别约为 34.4 倍和 16.0 倍。2026 年前三季度，Booking 收入 217.77 亿美元、净利润 57.50 亿美元，接近 Airbnb 的 111.55 亿美元和 28.66 亿美元的两倍；两者净利率分别为 26.4%和 25.7%。Booking 并非利润率明显更高，而是规模约为两倍；市场用接近两倍的利润倍数抵消了规模差异。
+
+Booking 的民宿业务也已具规模。2026Q3，Booking.com 约有 420 万处 alternative accommodations，贡献其约 37%的间夜；该类间夜同比增长 7%。若将 37%机械应用于 Booking Holdings 的 3.45 亿总间夜，只能得到约 1.28 亿间夜的偏高代理值，因为两个指标的品牌口径不同；Airbnb 同期 Nights and Seats 为 1.55 亿。Booking 未披露民宿 GMV、收入、抽佣率或利润，市场也无法给予可观察的独立估值，只能将其包含在 Booking 整体的成熟 OTA 倍数中。由于各公司的品牌范围、取消、支付、机票、体验座位和总额／净额口径不同，本版不把这些数据直接换算为市场份额。
+
+**引用:** [Booking 2026Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm)；[Booking Q3 财报](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000044/q3-26bkngearningsrelease.htm)；[Google Finance ABNB](https://www.google.com/finance/quote/ABNB:NASDAQ)；[Google Finance BKNG](https://www.google.com/finance/quote/BKNG:NASDAQ)
 
 **置信度：Medium。**
 
@@ -533,7 +549,13 @@ Q1 与 Q3 take rate 的极端差异主要来自预订与收入确认季节性，
 | Operating income | 2.865 | 25.7% |
 | Net income | 2.866 | 25.7% |
 
-成本结构显示最大可控投入是营销与产品开发。AI 客服首先改善 operations and support，但长期利润率能否提高还取决于营销效率和新业务投入。
+Operations and support 同比增加 0.80 亿美元，其中内部人员薪酬增加 0.61 亿美元、客户补偿及案件准备增加 0.47 亿美元，外包和专业服务因 AI 减少客服接触量而下降 0.42 亿美元。2025 年底，Airbnb 约有 8,200 名员工和 13,000 名第三方工作人员；第三方人员处理大多数常规客服，内部员工负责复杂敏感案件和客服赋能。AI 已降低外包客服成本，但内部扩员和赔付增加暂时抵消了节省。
+
+Product development 为 19.74 亿美元，其中 SBC 为 8.39 亿美元，占该项费用约 42.5%；同比增加的 2.09 亿美元中，1.93 亿美元来自人员薪酬增长。该项主要覆盖搜索推荐、全球支付、房东定价与日历、信任安全、客服 AI、新业务及底层平台，是以当期费用化的人员和第三方投入为主的软件平台研发。研发增长 12%，低于收入增长 18%，已出现一定经营杠杆，但 SBC 仍是重要股东成本。
+
+Sales and marketing 的 23.88 亿美元包括品牌及效果营销 15.62 亿美元，以及本地运营与政策 8.26 亿美元；后者包含相关人员成本。因此“营销和产品研发合计占收入约 39%”不等于 39%都用于广告和软件开发。营销费用增长 26%，高于收入增长，说明新客和国际扩张仍部分依靠增加投入；App 增长尚未转化为整体获客费用率下降。
+
+**引用:** [2025 10-K](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm)；[2026Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm)
 
 **置信度：High。**
 
@@ -752,6 +774,9 @@ Airbnb 在 2026Q3 证明了三件市场此前不完全相信的事：核心住�
 | M4 | [StockAnalysis](https://stockanalysis.com/stocks/abnb/statistics/) | 观察日市值与 EV 交叉验证 | Medium |
 | M5 | [Booking Holdings 2025 Factsheet](https://www.bookingholdings.com/about/factsheet/) | 竞品间夜、gross travel bookings 与 alternative accommodations 规模 | High（竞品一手披露） |
 | M6 | [The Information 关于个人出资的报道](https://www.linkedin.com/posts/airbnb-founder-chesky-is-self-funding-his-share-7524568819395137537-le_z/) | Chesky 个人出资现状与后续意向 | Medium（援引知情人士，非 SEC 披露） |
+| M7 | [Booking 2026Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm) | 竞品收入、利润、间夜和 alternative accommodations 结构 | High（竞品一手披露） |
+| M8 | [Booking Q3 财报](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000044/q3-26bkngearningsrelease.htm) | 竞品季度增长、调整后指标与指引 | High（竞品一手披露） |
+| M9 | [Google Finance：ABNB](https://www.google.com/finance/quote/ABNB:NASDAQ)／[BKNG](https://www.google.com/finance/quote/BKNG:NASDAQ) | 2026-12-07 市值与 P/E 交叉验证 | Medium |
 | D1 | [用户既有 Google Doc](https://docs.google.com/document/d/1d0YUkGDhWzWIGlQ9i80flXQCtC2gjbNM_lvctGxW3bY/edit) | 最终交叉验证；不作为事实主证据 | Low／cross-validation only |
 
 ## 研究边界
